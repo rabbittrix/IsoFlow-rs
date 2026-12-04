@@ -26,8 +26,10 @@ $ApiDst = Join-Path $Site "api"
 New-Item -ItemType Directory -Path $ApiDst | Out-Null
 Copy-Item -Recurse (Join-Path $Root "target\doc\*") $ApiDst
 Copy-Item (Join-Path $Docs "api-index-redirect.html") (Join-Path $ApiDst "index.html") -Force
+Copy-Item (Join-Path $Docs "serve.json") (Join-Path $Site "serve.json")
+Copy-Item (Join-Path $Docs ".nojekyll") (Join-Path $Site ".nojekyll")
 
 Write-Host ""
 Write-Host "Site ready: $Site"
-Write-Host "Run: npx --yes serve _site -p 1430"
+Write-Host "Run: .\scripts\serve-site.ps1"
 Write-Host "API:  http://127.0.0.1:1430/api/"
