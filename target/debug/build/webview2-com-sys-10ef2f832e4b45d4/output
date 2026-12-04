@@ -1,0 +1,2 @@
+cargo:rustc-link-search=native=J:\IsoFlow-rs\target\debug\build\webview2-com-sys-10ef2f832e4b45d4\out\x64
+cargo:rustc-link-lib=advapi32

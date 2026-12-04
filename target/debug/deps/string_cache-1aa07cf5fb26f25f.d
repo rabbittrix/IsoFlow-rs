@@ -1,0 +1,11 @@
+J:\IsoFlow-rs\target\debug\deps\string_cache-1aa07cf5fb26f25f.d: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\atom.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\dynamic_set.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\static_sets.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\trivial_impls.rs
+
+J:\IsoFlow-rs\target\debug\deps\libstring_cache-1aa07cf5fb26f25f.rlib: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\atom.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\dynamic_set.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\static_sets.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\trivial_impls.rs
+
+J:\IsoFlow-rs\target\debug\deps\libstring_cache-1aa07cf5fb26f25f.rmeta: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\atom.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\dynamic_set.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\static_sets.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\trivial_impls.rs
+
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\lib.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\atom.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\dynamic_set.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\static_sets.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\string_cache-0.11.0\src\trivial_impls.rs:

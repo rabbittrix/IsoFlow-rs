@@ -1,0 +1,4611 @@
+   0.432243500s  INFO prepare_target{force=false package_id=isoflow-cli v0.1.0 (J:\IsoFlow-rs\isoflow-cli) target="isoflow"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-cli v0.1.0 (J:\IsoFlow-rs\isoflow-cli)/Check { test: true }/TargetInner { name: "isoflow", doc: true, ..: with_path("J:\\IsoFlow-rs\\isoflow-cli\\src\\main.rs", Edition2021) }
+   0.432538400s  INFO prepare_target{force=false package_id=isoflow-cli v0.1.0 (J:\IsoFlow-rs\isoflow-cli) target="isoflow"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-cli-bc4dd95ccaad3367\test-bin-isoflow`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.446428700s  INFO prepare_target{force=false package_id=isoflow-core v0.1.0 (J:\IsoFlow-rs\isoflow-core) target="isoflow_core"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-core v0.1.0 (J:\IsoFlow-rs\isoflow-core)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("isoflow_core", ["lib"], "J:\\IsoFlow-rs\\isoflow-core\\src\\lib.rs", Edition2021) }
+   0.446727000s  INFO prepare_target{force=false package_id=isoflow-core v0.1.0 (J:\IsoFlow-rs\isoflow-core) target="isoflow_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-core-39a93131b0152fb1\test-lib-isoflow_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.650921200s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow_ui_lib"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)/Check { test: false }/TargetInner { ..: lib_target("isoflow_ui_lib", ["staticlib", "cdylib", "rlib"], "J:\\IsoFlow-rs\\isoflow-ui\\src\\lib.rs", Edition2021) }
+   0.650974000s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow_ui_lib"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-ui-ce7205801bc3662a\lib-isoflow_ui_lib`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.653055400s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "J:\\IsoFlow-rs\\isoflow-ui\\build.rs", Edition2021) }
+   0.653083600s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-ui-ec745b0722184308\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.697913400s  INFO prepare_target{force=false package_id=serde v1.0.229 target="serde"}: cargo::core::compiler::fingerprint: fingerprint error for serde v1.0.229/Check { test: false }/TargetInner { ..: lib_target("serde", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde-1.0.229\\src\\lib.rs", Edition2021) }
+   0.697955700s  INFO prepare_target{force=false package_id=serde v1.0.229 target="serde"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde-8c558006ea9f89d0\lib-serde`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_libgit2_prerelease
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.699842900s  INFO prepare_target{force=false package_id=serde_core v1.0.229 target="serde_core"}: cargo::core::compiler::fingerprint: fingerprint error for serde_core v1.0.229/Check { test: false }/TargetInner { ..: lib_target("serde_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde_core-1.0.229\\src\\lib.rs", Edition2021) }
+   0.699884300s  INFO prepare_target{force=false package_id=serde_core v1.0.229 target="serde_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde_core-89becc6b72a4995d\lib-serde_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.709758100s  INFO prepare_target{force=false package_id=tauri v2.13.0 target="tauri"}: cargo::core::compiler::fingerprint: fingerprint error for tauri v2.13.0/Check { test: false }/TargetInner { ..: lib_target("tauri", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tauri-2.13.0\\src\\lib.rs", Edition2024) }
+   0.709808200s  INFO prepare_target{force=false package_id=tauri v2.13.0 target="tauri"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tauri-7d6c13c5e2b30069\lib-tauri`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_libgit2_prerelease
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.712790700s  INFO prepare_target{force=false package_id=anyhow v1.0.105 target="anyhow"}: cargo::core::compiler::fingerprint: fingerprint error for anyhow v1.0.105/Check { test: false }/TargetInner { ..: lib_target("anyhow", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anyhow-1.0.105\\src\\lib.rs", Edition2021) }
+   0.712825700s  INFO prepare_target{force=false package_id=anyhow v1.0.105 target="anyhow"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\anyhow-c6d2b5d84d4a6e42\lib-anyhow`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.714391600s  INFO prepare_target{force=false package_id=cookie v0.18.3 target="cookie"}: cargo::core::compiler::fingerprint: fingerprint error for cookie v0.18.3/Check { test: false }/TargetInner { ..: lib_target("cookie", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\cookie-0.18.3\\src\\lib.rs", Edition2018) }
+   0.714424600s  INFO prepare_target{force=false package_id=cookie v0.18.3 target="cookie"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\cookie-526225fd0e8b0215\lib-cookie`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.716624500s  INFO prepare_target{force=false package_id=time v0.3.55 target="time"}: cargo::core::compiler::fingerprint: fingerprint error for time v0.3.55/Check { test: false }/TargetInner { benched: false, ..: lib_target("time", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\time-0.3.55\\src\\lib.rs", Edition2024) }
+   0.716758400s  INFO prepare_target{force=false package_id=time v0.3.55 target="time"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\time-45258eddeef15d95\lib-time`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.717731000s  INFO prepare_target{force=false package_id=deranged v0.5.9 target="deranged"}: cargo::core::compiler::fingerprint: fingerprint error for deranged v0.5.9/Check { test: false }/TargetInner { ..: lib_target("deranged", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\deranged-0.5.9\\src\\lib.rs", Edition2024) }
+   0.717758800s  INFO prepare_target{force=false package_id=deranged v0.5.9 target="deranged"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\deranged-dbd02a2db27986e8\lib-deranged`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.718766300s  INFO prepare_target{force=false package_id=num-conv v0.2.2 target="num_conv"}: cargo::core::compiler::fingerprint: fingerprint error for num-conv v0.2.2/Check { test: false }/TargetInner { ..: lib_target("num_conv", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\num-conv-0.2.2\\src\\lib.rs", Edition2021) }
+   0.718792800s  INFO prepare_target{force=false package_id=num-conv v0.2.2 target="num_conv"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\num-conv-6b7a0a6afa9d2586\lib-num_conv`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.719724200s  INFO prepare_target{force=false package_id=powerfmt v0.2.1 target="powerfmt"}: cargo::core::compiler::fingerprint: fingerprint error for powerfmt v0.2.1/Check { test: false }/TargetInner { ..: lib_target("powerfmt", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\powerfmt-0.2.1\\src\\lib.rs", Edition2021) }
+   0.719750800s  INFO prepare_target{force=false package_id=powerfmt v0.2.1 target="powerfmt"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\powerfmt-d61cc7d493bf4832\lib-powerfmt`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.720794600s  INFO prepare_target{force=false package_id=time-core v0.1.9 target="time_core"}: cargo::core::compiler::fingerprint: fingerprint error for time-core v0.1.9/Check { test: false }/TargetInner { ..: lib_target("time_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\time-core-0.1.9\\src\\lib.rs", Edition2024) }
+   0.720820300s  INFO prepare_target{force=false package_id=time-core v0.1.9 target="time_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\time-core-44789b0f2e20a882\lib-time_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.721962200s  INFO prepare_target{force=false package_id=dirs v7.0.0 target="dirs"}: cargo::core::compiler::fingerprint: fingerprint error for dirs v7.0.0/Check { test: false }/TargetInner { ..: lib_target("dirs", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\dirs-7.0.0\\src\\lib.rs", Edition2015) }
+   0.721986400s  INFO prepare_target{force=false package_id=dirs v7.0.0 target="dirs"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\dirs-53984aee0c753ba2\lib-dirs`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.722713400s  INFO prepare_target{force=false package_id=dirs-sys v0.5.0 target="dirs_sys"}: cargo::core::compiler::fingerprint: fingerprint error for dirs-sys v0.5.0/Check { test: false }/TargetInner { ..: lib_target("dirs_sys", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\dirs-sys-0.5.0\\src\\lib.rs", Edition2015) }
+   0.722737100s  INFO prepare_target{force=false package_id=dirs-sys v0.5.0 target="dirs_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\dirs-sys-4fbbbe1e86ebe5f7\lib-dirs_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.723697000s  INFO prepare_target{force=false package_id=option-ext v0.2.0 target="option_ext"}: cargo::core::compiler::fingerprint: fingerprint error for option-ext v0.2.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("option_ext", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\option-ext-0.2.0\\src\\lib.rs", Edition2015) }
+   0.723721700s  INFO prepare_target{force=false package_id=option-ext v0.2.0 target="option_ext"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\option-ext-889ccae949805c0c\lib-option_ext`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.724678400s  INFO prepare_target{force=false package_id=windows-sys v0.101.0 target="windows_sys"}: cargo::core::compiler::fingerprint: fingerprint error for windows-sys v0.101.0/Check { test: false }/TargetInner { tested: false, doctest: false, ..: lib_target("windows_sys", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-sys-0.101.0\\src\\lib.rs", Edition2024) }
+   0.724703700s  INFO prepare_target{force=false package_id=windows-sys v0.101.0 target="windows_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-sys-0c7333a3b8fecd98\lib-windows_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.725583900s  INFO prepare_target{force=false package_id=windows-link v0.101.0 target="windows_link"}: cargo::core::compiler::fingerprint: fingerprint error for windows-link v0.101.0/Check { test: false }/TargetInner { ..: lib_target("windows_link", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-link-0.101.0\\src\\lib.rs", Edition2024) }
+   0.725609600s  INFO prepare_target{force=false package_id=windows-link v0.101.0 target="windows_link"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-link-da44713c2ead251f\lib-windows_link`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.726490600s  INFO prepare_target{force=false package_id=dunce v1.0.5 target="dunce"}: cargo::core::compiler::fingerprint: fingerprint error for dunce v1.0.5/Check { test: false }/TargetInner { ..: lib_target("dunce", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\dunce-1.0.5\\src\\lib.rs", Edition2021) }
+   0.726513600s  INFO prepare_target{force=false package_id=dunce v1.0.5 target="dunce"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\dunce-d9686b65cd042a3a\lib-dunce`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.727496400s  INFO prepare_target{force=false package_id=getrandom v0.3.4 target="getrandom"}: cargo::core::compiler::fingerprint: fingerprint error for getrandom v0.3.4/Check { test: false }/TargetInner { ..: lib_target("getrandom", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\getrandom-0.3.4\\src\\lib.rs", Edition2021) }
+   0.727519000s  INFO prepare_target{force=false package_id=getrandom v0.3.4 target="getrandom"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\getrandom-9b07f45f649c7cbe\lib-getrandom`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.728357800s  INFO prepare_target{force=false package_id=cfg-if v1.0.5 target="cfg_if"}: cargo::core::compiler::fingerprint: fingerprint error for cfg-if v1.0.5/Check { test: false }/TargetInner { ..: lib_target("cfg_if", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\cfg-if-1.0.5\\src\\lib.rs", Edition2018) }
+   0.728380200s  INFO prepare_target{force=false package_id=cfg-if v1.0.5 target="cfg_if"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\cfg-if-7c08e9195446dc64\lib-cfg_if`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.731081200s  INFO prepare_target{force=false package_id=glob v0.3.4 target="glob"}: cargo::core::compiler::fingerprint: fingerprint error for glob v0.3.4/Check { test: false }/TargetInner { ..: lib_target("glob", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\glob-0.3.4\\src\\lib.rs", Edition2021) }
+   0.731125000s  INFO prepare_target{force=false package_id=glob v0.3.4 target="glob"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\glob-5a547f938917361e\lib-glob`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.732386800s  INFO prepare_target{force=false package_id=http v1.6.0 target="http"}: cargo::core::compiler::fingerprint: fingerprint error for http v1.6.0/Check { test: false }/TargetInner { ..: lib_target("http", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\http-1.6.0\\src\\lib.rs", Edition2021) }
+   0.732430500s  INFO prepare_target{force=false package_id=http v1.6.0 target="http"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\http-608a6b41ff447af8\lib-http`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.733894000s  INFO prepare_target{force=false package_id=bytes v1.12.2 target="bytes"}: cargo::core::compiler::fingerprint: fingerprint error for bytes v1.12.2/Check { test: false }/TargetInner { ..: lib_target("bytes", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\bytes-1.12.2\\src\\lib.rs", Edition2021) }
+   0.733931200s  INFO prepare_target{force=false package_id=bytes v1.12.2 target="bytes"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\bytes-3752cf9b71143c86\lib-bytes`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.735313400s  INFO prepare_target{force=false package_id=itoa v1.0.19 target="itoa"}: cargo::core::compiler::fingerprint: fingerprint error for itoa v1.0.19/Check { test: false }/TargetInner { ..: lib_target("itoa", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\itoa-1.0.19\\src\\lib.rs", Edition2021) }
+   0.735349600s  INFO prepare_target{force=false package_id=itoa v1.0.19 target="itoa"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\itoa-4758bd3339d0e63e\lib-itoa`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.736531100s  INFO prepare_target{force=false package_id=log v0.4.35 target="log"}: cargo::core::compiler::fingerprint: fingerprint error for log v0.4.35/Check { test: false }/TargetInner { ..: lib_target("log", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\log-0.4.35\\src\\lib.rs", Edition2021) }
+   0.736566700s  INFO prepare_target{force=false package_id=log v0.4.35 target="log"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\log-6f5825244f9350c7\lib-log`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.738007000s  INFO prepare_target{force=false package_id=mime v0.3.18 target="mime"}: cargo::core::compiler::fingerprint: fingerprint error for mime v0.3.18/Check { test: false }/TargetInner { ..: lib_target("mime", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\mime-0.3.18\\src\\lib.rs", Edition2015) }
+   0.738042700s  INFO prepare_target{force=false package_id=mime v0.3.18 target="mime"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\mime-f650c2538e5eccdc\lib-mime`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.739333800s  INFO prepare_target{force=false package_id=muda v0.22.1 target="muda"}: cargo::core::compiler::fingerprint: fingerprint error for muda v0.22.1/Check { test: false }/TargetInner { ..: lib_target("muda", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\muda-0.22.1\\src\\lib.rs", Edition2021) }
+   0.739371600s  INFO prepare_target{force=false package_id=muda v0.22.1 target="muda"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\muda-0429747b09f9da4a\lib-muda`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.740789800s  INFO prepare_target{force=false package_id=crossbeam-channel v0.5.17 target="crossbeam_channel"}: cargo::core::compiler::fingerprint: fingerprint error for crossbeam-channel v0.5.17/Check { test: false }/TargetInner { ..: lib_target("crossbeam_channel", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\crossbeam-channel-0.5.17\\src\\lib.rs", Edition2021) }
+   0.740828500s  INFO prepare_target{force=false package_id=crossbeam-channel v0.5.17 target="crossbeam_channel"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\crossbeam-channel-9f132da7990755af\lib-crossbeam_channel`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.742286400s  INFO prepare_target{force=false package_id=crossbeam-utils v0.8.23 target="crossbeam_utils"}: cargo::core::compiler::fingerprint: fingerprint error for crossbeam-utils v0.8.23/Check { test: false }/TargetInner { ..: lib_target("crossbeam_utils", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\crossbeam-utils-0.8.23\\src\\lib.rs", Edition2021) }
+   0.742424600s  INFO prepare_target{force=false package_id=crossbeam-utils v0.8.23 target="crossbeam_utils"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\crossbeam-utils-3951890fa81ca390\lib-crossbeam_utils`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.745671000s  INFO prepare_target{force=false package_id=dpi v0.1.2 target="dpi"}: cargo::core::compiler::fingerprint: fingerprint error for dpi v0.1.2/Check { test: false }/TargetInner { ..: lib_target("dpi", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\dpi-0.1.2\\src\\lib.rs", Edition2021) }
+   0.745708300s  INFO prepare_target{force=false package_id=dpi v0.1.2 target="dpi"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\dpi-c3616237a24fbc4b\lib-dpi`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.754231000s  INFO prepare_target{force=false package_id=keyboard-types v0.8.3 target="keyboard_types"}: cargo::core::compiler::fingerprint: fingerprint error for keyboard-types v0.8.3/Check { test: false }/TargetInner { ..: lib_target("keyboard_types", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\keyboard-types-0.8.3\\src\\lib.rs", Edition2021) }
+   0.754263900s  INFO prepare_target{force=false package_id=keyboard-types v0.8.3 target="keyboard_types"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\keyboard-types-fc8024f3fe8725fc\lib-keyboard_types`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.755433100s  INFO prepare_target{force=false package_id=bitflags v2.13.2 target="bitflags"}: cargo::core::compiler::fingerprint: fingerprint error for bitflags v2.13.2/Check { test: false }/TargetInner { ..: lib_target("bitflags", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\bitflags-2.13.2\\src\\lib.rs", Edition2021) }
+   0.755463100s  INFO prepare_target{force=false package_id=bitflags v2.13.2 target="bitflags"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\bitflags-6bd25440d6110697\lib-bitflags`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.757507000s  INFO prepare_target{force=false package_id=thiserror v2.0.21 target="thiserror"}: cargo::core::compiler::fingerprint: fingerprint error for thiserror v2.0.21/Check { test: false }/TargetInner { ..: lib_target("thiserror", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\thiserror-2.0.21\\src\\lib.rs", Edition2021) }
+   0.757538000s  INFO prepare_target{force=false package_id=thiserror v2.0.21 target="thiserror"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\thiserror-27bd0c884b89ca1a\lib-thiserror`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.758668400s  INFO prepare_target{force=false package_id=windows-sys v0.61.2 target="windows_sys"}: cargo::core::compiler::fingerprint: fingerprint error for windows-sys v0.61.2/Check { test: false }/TargetInner { tested: false, doctest: false, ..: lib_target("windows_sys", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-sys-0.61.2\\src\\lib.rs", Edition2021) }
+   0.758697500s  INFO prepare_target{force=false package_id=windows-sys v0.61.2 target="windows_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-sys-1ae86301561185bc\lib-windows_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.760613600s  INFO prepare_target{force=false package_id=windows-link v0.2.1 target="windows_link"}: cargo::core::compiler::fingerprint: fingerprint error for windows-link v0.2.1/Check { test: false }/TargetInner { ..: lib_target("windows_link", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-link-0.2.1\\src\\lib.rs", Edition2021) }
+   0.760646500s  INFO prepare_target{force=false package_id=windows-link v0.2.1 target="windows_link"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-link-1037cdf714bd4810\lib-windows_link`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.761633800s  INFO prepare_target{force=false package_id=percent-encoding v2.3.2 target="percent_encoding"}: cargo::core::compiler::fingerprint: fingerprint error for percent-encoding v2.3.2/Check { test: false }/TargetInner { ..: lib_target("percent_encoding", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\percent-encoding-2.3.2\\src\\lib.rs", Edition2018) }
+   0.761663900s  INFO prepare_target{force=false package_id=percent-encoding v2.3.2 target="percent_encoding"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\percent-encoding-eebf701bc228c1c0\lib-percent_encoding`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.763277100s  INFO prepare_target{force=false package_id=raw-window-handle v0.6.2 target="raw_window_handle"}: cargo::core::compiler::fingerprint: fingerprint error for raw-window-handle v0.6.2/Check { test: false }/TargetInner { ..: lib_target("raw_window_handle", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\raw-window-handle-0.6.2\\src\\lib.rs", Edition2021) }
+   0.763310000s  INFO prepare_target{force=false package_id=raw-window-handle v0.6.2 target="raw_window_handle"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\raw-window-handle-bd9d64105fef5c9e\lib-raw_window_handle`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.764633900s  INFO prepare_target{force=false package_id=serde_json v1.0.154 target="serde_json"}: cargo::core::compiler::fingerprint: fingerprint error for serde_json v1.0.154/Check { test: false }/TargetInner { ..: lib_target("serde_json", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde_json-1.0.154\\src\\lib.rs", Edition2021) }
+   0.764667900s  INFO prepare_target{force=false package_id=serde_json v1.0.154 target="serde_json"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde_json-e5ab60760ba63c41\lib-serde_json`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.765739800s  INFO prepare_target{force=false package_id=memchr v2.8.3 target="memchr"}: cargo::core::compiler::fingerprint: fingerprint error for memchr v2.8.3/Check { test: false }/TargetInner { benched: false, ..: lib_target("memchr", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\memchr-2.8.3\\src\\lib.rs", Edition2021) }
+   0.765774000s  INFO prepare_target{force=false package_id=memchr v2.8.3 target="memchr"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\memchr-b36393556caded77\lib-memchr`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.768315100s  INFO prepare_target{force=false package_id=zmij v1.0.23 target="zmij"}: cargo::core::compiler::fingerprint: fingerprint error for zmij v1.0.23/Check { test: false }/TargetInner { ..: lib_target("zmij", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\zmij-1.0.23\\src\\lib.rs", Edition2021) }
+   0.768350600s  INFO prepare_target{force=false package_id=zmij v1.0.23 target="zmij"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\zmij-44035418bc510b7b\lib-zmij`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.769906500s  INFO prepare_target{force=false package_id=serialize-to-javascript v0.1.2 target="serialize_to_javascript"}: cargo::core::compiler::fingerprint: fingerprint error for serialize-to-javascript v0.1.2/Check { test: false }/TargetInner { ..: lib_target("serialize_to_javascript", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serialize-to-javascript-0.1.2\\src\\lib.rs", Edition2021) }
+   0.769942300s  INFO prepare_target{force=false package_id=serialize-to-javascript v0.1.2 target="serialize_to_javascript"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serialize-to-javascript-16404d16c3de3487\lib-serialize_to_javascript`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.776657500s  INFO prepare_target{force=false package_id=tauri-runtime v2.13.0 target="tauri_runtime"}: cargo::core::compiler::fingerprint: fingerprint error for tauri-runtime v2.13.0/Check { test: false }/TargetInner { ..: lib_target("tauri_runtime", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tauri-runtime-2.13.0\\src\\lib.rs", Edition2024) }
+   0.776704400s  INFO prepare_target{force=false package_id=tauri-runtime v2.13.0 target="tauri_runtime"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tauri-runtime-e1d77082561d0157\lib-tauri_runtime`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.779919700s  INFO prepare_target{force=false package_id=tauri-utils v2.11.0 target="tauri_utils"}: cargo::core::compiler::fingerprint: fingerprint error for tauri-utils v2.11.0/Check { test: false }/TargetInner { ..: lib_target("tauri_utils", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tauri-utils-2.11.0\\src\\lib.rs", Edition2024) }
+   0.779980800s  INFO prepare_target{force=false package_id=tauri-utils v2.11.0 target="tauri_utils"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tauri-utils-01a3984cafea7a68\lib-tauri_utils`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.781593700s  INFO prepare_target{force=false package_id=brotli v9.1.5 target="brotli"}: cargo::core::compiler::fingerprint: fingerprint error for brotli v9.1.5/Check { test: false }/TargetInner { ..: lib_target("brotli", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\brotli-9.1.5\\src\\lib.rs", Edition2015) }
+   0.781623100s  INFO prepare_target{force=false package_id=brotli v9.1.5 target="brotli"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\brotli-bf3f459e662a5390\lib-brotli`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.782806000s  INFO prepare_target{force=false package_id=alloc-no-stdlib v3.0.0 target="alloc_no_stdlib"}: cargo::core::compiler::fingerprint: fingerprint error for alloc-no-stdlib v3.0.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("alloc_no_stdlib", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\alloc-no-stdlib-3.0.0\\src\\lib.rs", Edition2015) }
+   0.782838700s  INFO prepare_target{force=false package_id=alloc-no-stdlib v3.0.0 target="alloc_no_stdlib"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\alloc-no-stdlib-315de58e18953dd1\lib-alloc_no_stdlib`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.784025400s  INFO prepare_target{force=false package_id=alloc-stdlib v0.3.0 target="alloc_stdlib"}: cargo::core::compiler::fingerprint: fingerprint error for alloc-stdlib v0.3.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("alloc_stdlib", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\alloc-stdlib-0.3.0\\src\\lib.rs", Edition2015) }
+   0.784055600s  INFO prepare_target{force=false package_id=alloc-stdlib v0.3.0 target="alloc_stdlib"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\alloc-stdlib-2dedb9fce17a2c07\lib-alloc_stdlib`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.784975800s  INFO prepare_target{force=false package_id=brotli-decompressor v6.4.2 target="brotli_decompressor"}: cargo::core::compiler::fingerprint: fingerprint error for brotli-decompressor v6.4.2/Check { test: false }/TargetInner { ..: lib_target("brotli_decompressor", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\brotli-decompressor-6.4.2\\src\\lib.rs", Edition2015) }
+   0.785003900s  INFO prepare_target{force=false package_id=brotli-decompressor v6.4.2 target="brotli_decompressor"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\brotli-decompressor-828e6e2e58c781c2\lib-brotli_decompressor`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.786145800s  INFO prepare_target{force=false package_id=ctor v1.0.14 target="ctor"}: cargo::core::compiler::fingerprint: fingerprint error for ctor v1.0.14/Check { test: false }/TargetInner { ..: lib_target("ctor", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\ctor-1.0.14\\src\\lib.rs", Edition2021) }
+   0.786173000s  INFO prepare_target{force=false package_id=ctor v1.0.14 target="ctor"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\ctor-39617be3a9893802\lib-ctor`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.787211100s  INFO prepare_target{force=false package_id=infer v0.22.0 target="infer"}: cargo::core::compiler::fingerprint: fingerprint error for infer v0.22.0/Check { test: false }/TargetInner { ..: lib_target("infer", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\infer-0.22.0\\src\\lib.rs", Edition2021) }
+   0.787236400s  INFO prepare_target{force=false package_id=infer v0.22.0 target="infer"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\infer-3535e565c3284a4f\lib-infer`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.788075100s  INFO prepare_target{force=false package_id=cfb v0.14.0 target="cfb"}: cargo::core::compiler::fingerprint: fingerprint error for cfb v0.14.0/Check { test: false }/TargetInner { ..: lib_target("cfb", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\cfb-0.14.0\\src\\lib.rs", Edition2018) }
+   0.788099600s  INFO prepare_target{force=false package_id=cfb v0.14.0 target="cfb"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\cfb-c3fea1e0c10db399\lib-cfb`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.789125600s  INFO prepare_target{force=false package_id=fnv v1.0.7 target="fnv"}: cargo::core::compiler::fingerprint: fingerprint error for fnv v1.0.7/Check { test: false }/TargetInner { ..: lib_target("fnv", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\fnv-1.0.7\\lib.rs", Edition2015) }
+   0.789165600s  INFO prepare_target{force=false package_id=fnv v1.0.7 target="fnv"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\fnv-34fe107d728a7d32\lib-fnv`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.789973600s  INFO prepare_target{force=false package_id=uuid v1.29.3 target="uuid"}: cargo::core::compiler::fingerprint: fingerprint error for uuid v1.29.3/Check { test: false }/TargetInner { ..: lib_target("uuid", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\uuid-1.29.3\\src\\lib.rs", Edition2021) }
+   0.789995900s  INFO prepare_target{force=false package_id=uuid v1.29.3 target="uuid"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\uuid-f77e45aa50b81375\lib-uuid`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.791066800s  INFO prepare_target{force=false package_id=web-time v1.1.0 target="web_time"}: cargo::core::compiler::fingerprint: fingerprint error for web-time v1.1.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("web_time", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\web-time-1.1.0\\src\\lib.rs", Edition2021) }
+   0.791091200s  INFO prepare_target{force=false package_id=web-time v1.1.0 target="web_time"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\web-time-54fa2807c3c75972\lib-web_time`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.792349900s  INFO prepare_target{force=false package_id=json-patch v5.0.0 target="json_patch"}: cargo::core::compiler::fingerprint: fingerprint error for json-patch v5.0.0/Check { test: false }/TargetInner { ..: lib_target("json_patch", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\json-patch-5.0.0\\src\\lib.rs", Edition2021) }
+   0.792373700s  INFO prepare_target{force=false package_id=json-patch v5.0.0 target="json_patch"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\json-patch-25ea580805ad76b2\lib-json_patch`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.793212400s  INFO prepare_target{force=false package_id=jsonptr v0.8.2 target="jsonptr"}: cargo::core::compiler::fingerprint: fingerprint error for jsonptr v0.8.2/Check { test: false }/TargetInner { ..: lib_target("jsonptr", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\jsonptr-0.8.2\\src\\lib.rs", Edition2021) }
+   0.793235500s  INFO prepare_target{force=false package_id=jsonptr v0.8.2 target="jsonptr"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\jsonptr-37758254564b3c9e\lib-jsonptr`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.794264300s  INFO prepare_target{force=false package_id=phf v0.14.0 target="phf"}: cargo::core::compiler::fingerprint: fingerprint error for phf v0.14.0/Check { test: false }/TargetInner { tested: false, ..: lib_target("phf", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\phf-0.14.0\\src\\lib.rs", Edition2024) }
+   0.794287600s  INFO prepare_target{force=false package_id=phf v0.14.0 target="phf"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\phf-8501b7c457faf122\lib-phf`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.795374100s  INFO prepare_target{force=false package_id=phf_shared v0.14.0 target="phf_shared"}: cargo::core::compiler::fingerprint: fingerprint error for phf_shared v0.14.0/Check { test: false }/TargetInner { ..: lib_target("phf_shared", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\phf_shared-0.14.0\\src\\lib.rs", Edition2024) }
+   0.795415900s  INFO prepare_target{force=false package_id=phf_shared v0.14.0 target="phf_shared"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\phf_shared-7bd4e294e660a688\lib-phf_shared`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.796912000s  INFO prepare_target{force=false package_id=siphasher v1.0.4 target="siphasher"}: cargo::core::compiler::fingerprint: fingerprint error for siphasher v1.0.4/Check { test: false }/TargetInner { ..: lib_target("siphasher", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\siphasher-1.0.4\\src\\lib.rs", Edition2018) }
+   0.796938900s  INFO prepare_target{force=false package_id=siphasher v1.0.4 target="siphasher"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\siphasher-675cbe72c52ab813\lib-siphasher`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.797886200s  INFO prepare_target{force=false package_id=plist v1.10.5 target="plist"}: cargo::core::compiler::fingerprint: fingerprint error for plist v1.10.5/Check { test: false }/TargetInner { ..: lib_target("plist", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\plist-1.10.5\\src\\lib.rs", Edition2024) }
+   0.797910300s  INFO prepare_target{force=false package_id=plist v1.10.5 target="plist"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\plist-7c99719f4b0e9bee\lib-plist`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.798799700s  INFO prepare_target{force=false package_id=base64 v0.23.1 target="base64"}: cargo::core::compiler::fingerprint: fingerprint error for base64 v0.23.1/Check { test: false }/TargetInner { ..: lib_target("base64", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\base64-0.23.1\\src\\lib.rs", Edition2021) }
+   0.798824800s  INFO prepare_target{force=false package_id=base64 v0.23.1 target="base64"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\base64-cd5e2aefaa1ff8c3\lib-base64`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.799863000s  INFO prepare_target{force=false package_id=indexmap v2.14.2 target="indexmap"}: cargo::core::compiler::fingerprint: fingerprint error for indexmap v2.14.2/Check { test: false }/TargetInner { benched: false, ..: lib_target("indexmap", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\indexmap-2.14.2\\src\\lib.rs", Edition2024) }
+   0.799886900s  INFO prepare_target{force=false package_id=indexmap v2.14.2 target="indexmap"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\indexmap-0c04e951c5cc0dd0\lib-indexmap`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.801051100s  INFO prepare_target{force=false package_id=equivalent v1.0.3 target="equivalent"}: cargo::core::compiler::fingerprint: fingerprint error for equivalent v1.0.3/Check { test: false }/TargetInner { ..: lib_target("equivalent", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\equivalent-1.0.3\\src\\lib.rs", Edition2015) }
+   0.801075300s  INFO prepare_target{force=false package_id=equivalent v1.0.3 target="equivalent"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\equivalent-1efea75d9a20f89d\lib-equivalent`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.801985300s  INFO prepare_target{force=false package_id=hashbrown v0.17.2 target="hashbrown"}: cargo::core::compiler::fingerprint: fingerprint error for hashbrown v0.17.2/Check { test: false }/TargetInner { ..: lib_target("hashbrown", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\hashbrown-0.17.2\\src\\lib.rs", Edition2024) }
+   0.802008000s  INFO prepare_target{force=false package_id=hashbrown v0.17.2 target="hashbrown"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\hashbrown-b4afad49df21dd56\lib-hashbrown`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.803167000s  INFO prepare_target{force=false package_id=quick-xml v0.42.0 target="quick_xml"}: cargo::core::compiler::fingerprint: fingerprint error for quick-xml v0.42.0/Check { test: false }/TargetInner { benched: false, ..: lib_target("quick_xml", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\quick-xml-0.42.0\\src\\lib.rs", Edition2024) }
+   0.803199200s  INFO prepare_target{force=false package_id=quick-xml v0.42.0 target="quick_xml"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\quick-xml-1cd44c90a6f6fec6\lib-quick_xml`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.804307700s  INFO prepare_target{force=false package_id=regex v1.13.2 target="regex"}: cargo::core::compiler::fingerprint: fingerprint error for regex v1.13.2/Check { test: false }/TargetInner { ..: lib_target("regex", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\regex-1.13.2\\src\\lib.rs", Edition2021) }
+   0.804337200s  INFO prepare_target{force=false package_id=regex v1.13.2 target="regex"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\regex-68f2b73303b3d2a7\lib-regex`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.805237800s  INFO prepare_target{force=false package_id=aho-corasick v1.1.5 target="aho_corasick"}: cargo::core::compiler::fingerprint: fingerprint error for aho-corasick v1.1.5/Check { test: false }/TargetInner { ..: lib_target("aho_corasick", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\aho-corasick-1.1.5\\src\\lib.rs", Edition2021) }
+   0.805266800s  INFO prepare_target{force=false package_id=aho-corasick v1.1.5 target="aho_corasick"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\aho-corasick-233914fa604f1ca6\lib-aho_corasick`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.806547600s  INFO prepare_target{force=false package_id=regex-automata v0.4.19 target="regex_automata"}: cargo::core::compiler::fingerprint: fingerprint error for regex-automata v0.4.19/Check { test: false }/TargetInner { benched: false, ..: lib_target("regex_automata", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\regex-automata-0.4.19\\src\\lib.rs", Edition2021) }
+   0.806576700s  INFO prepare_target{force=false package_id=regex-automata v0.4.19 target="regex_automata"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\regex-automata-8d6c29835fe0c2d0\lib-regex_automata`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.807772800s  INFO prepare_target{force=false package_id=regex-syntax v0.8.12 target="regex_syntax"}: cargo::core::compiler::fingerprint: fingerprint error for regex-syntax v0.8.12/Check { test: false }/TargetInner { ..: lib_target("regex_syntax", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\regex-syntax-0.8.12\\src\\lib.rs", Edition2021) }
+   0.807800600s  INFO prepare_target{force=false package_id=regex-syntax v0.8.12 target="regex_syntax"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\regex-syntax-368d539f8dde5571\lib-regex_syntax`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.808968900s  INFO prepare_target{force=false package_id=semver v1.0.28 target="semver"}: cargo::core::compiler::fingerprint: fingerprint error for semver v1.0.28/Check { test: false }/TargetInner { ..: lib_target("semver", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\semver-1.0.28\\src\\lib.rs", Edition2021) }
+   0.808999100s  INFO prepare_target{force=false package_id=semver v1.0.28 target="semver"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\semver-833842c05726b2ad\lib-semver`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.810425600s  INFO prepare_target{force=false package_id=serde-untagged v0.1.9 target="serde_untagged"}: cargo::core::compiler::fingerprint: fingerprint error for serde-untagged v0.1.9/Check { test: false }/TargetInner { ..: lib_target("serde_untagged", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde-untagged-0.1.9\\src\\lib.rs", Edition2021) }
+   0.810454900s  INFO prepare_target{force=false package_id=serde-untagged v0.1.9 target="serde_untagged"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde-untagged-23c170c32482cd15\lib-serde_untagged`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.811519700s  INFO prepare_target{force=false package_id=erased-serde v0.4.11 target="erased_serde"}: cargo::core::compiler::fingerprint: fingerprint error for erased-serde v0.4.11/Check { test: false }/TargetInner { ..: lib_target("erased_serde", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\erased-serde-0.4.11\\src\\lib.rs", Edition2021) }
+   0.811547800s  INFO prepare_target{force=false package_id=erased-serde v0.4.11 target="erased_serde"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\erased-serde-dc871a4fed213334\lib-erased_serde`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.813286700s  INFO prepare_target{force=false package_id=typeid v1.0.3 target="typeid"}: cargo::core::compiler::fingerprint: fingerprint error for typeid v1.0.3/Check { test: false }/TargetInner { ..: lib_target("typeid", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\typeid-1.0.3\\src\\lib.rs", Edition2018) }
+   0.813313200s  INFO prepare_target{force=false package_id=typeid v1.0.3 target="typeid"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\typeid-ee40fae5b0a886e9\lib-typeid`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.815031600s  INFO prepare_target{force=false package_id=serde_with v3.25.0 target="serde_with"}: cargo::core::compiler::fingerprint: fingerprint error for serde_with v3.25.0/Check { test: false }/TargetInner { ..: lib_target("serde_with", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde_with-3.25.0\\src\\lib.rs", Edition2021) }
+   0.815078500s  INFO prepare_target{force=false package_id=serde_with v3.25.0 target="serde_with"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde_with-a2111b1d696a16f4\lib-serde_with`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.817388700s  INFO prepare_target{force=false package_id=toml v1.2.3+spec-1.1.0 target="toml"}: cargo::core::compiler::fingerprint: fingerprint error for toml v1.2.3+spec-1.1.0/Check { test: false }/TargetInner { ..: lib_target("toml", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\toml-1.2.3+spec-1.1.0\\src\\lib.rs", Edition2024) }
+   0.817422100s  INFO prepare_target{force=false package_id=toml v1.2.3+spec-1.1.0 target="toml"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\toml-cf1eea5e07b30f34\lib-toml`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.818756500s  INFO prepare_target{force=false package_id=serde_spanned v1.1.3 target="serde_spanned"}: cargo::core::compiler::fingerprint: fingerprint error for serde_spanned v1.1.3/Check { test: false }/TargetInner { ..: lib_target("serde_spanned", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\serde_spanned-1.1.3\\src\\lib.rs", Edition2024) }
+   0.818788000s  INFO prepare_target{force=false package_id=serde_spanned v1.1.3 target="serde_spanned"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\serde_spanned-d2260ed09a75f013\lib-serde_spanned`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.819958600s  INFO prepare_target{force=false package_id=toml_datetime v1.1.3+spec-1.1.0 target="toml_datetime"}: cargo::core::compiler::fingerprint: fingerprint error for toml_datetime v1.1.3+spec-1.1.0/Check { test: false }/TargetInner { ..: lib_target("toml_datetime", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\toml_datetime-1.1.3+spec-1.1.0\\src\\lib.rs", Edition2024) }
+   0.820001700s  INFO prepare_target{force=false package_id=toml_datetime v1.1.3+spec-1.1.0 target="toml_datetime"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\toml_datetime-13adfb39a012aa17\lib-toml_datetime`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.820916100s  INFO prepare_target{force=false package_id=toml_parser v1.1.7+spec-1.1.0 target="toml_parser"}: cargo::core::compiler::fingerprint: fingerprint error for toml_parser v1.1.7+spec-1.1.0/Check { test: false }/TargetInner { ..: lib_target("toml_parser", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\toml_parser-1.1.7+spec-1.1.0\\src\\lib.rs", Edition2024) }
+   0.820945200s  INFO prepare_target{force=false package_id=toml_parser v1.1.7+spec-1.1.0 target="toml_parser"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\toml_parser-32d86d426e0f6865\lib-toml_parser`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.822143600s  INFO prepare_target{force=false package_id=winnow v1.0.5 target="winnow"}: cargo::core::compiler::fingerprint: fingerprint error for winnow v1.0.5/Check { test: false }/TargetInner { ..: lib_target("winnow", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winnow-1.0.5\\src\\lib.rs", Edition2021) }
+   0.822172600s  INFO prepare_target{force=false package_id=winnow v1.0.5 target="winnow"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\winnow-8d40fe6de9ab22aa\lib-winnow`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.823132800s  INFO prepare_target{force=false package_id=toml_writer v1.2.0+spec-1.1.0 target="toml_writer"}: cargo::core::compiler::fingerprint: fingerprint error for toml_writer v1.2.0+spec-1.1.0/Check { test: false }/TargetInner { ..: lib_target("toml_writer", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\toml_writer-1.2.0+spec-1.1.0\\src\\lib.rs", Edition2024) }
+   0.823161100s  INFO prepare_target{force=false package_id=toml_writer v1.2.0+spec-1.1.0 target="toml_writer"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\toml_writer-404cf9614d7f6a72\lib-toml_writer`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.824281900s  INFO prepare_target{force=false package_id=url v2.5.9 target="url"}: cargo::core::compiler::fingerprint: fingerprint error for url v2.5.9/Check { test: false }/TargetInner { ..: lib_target("url", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\url-2.5.9\\src\\lib.rs", Edition2018) }
+   0.824313400s  INFO prepare_target{force=false package_id=url v2.5.9 target="url"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\url-761cce59e6cd654e\lib-url`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.825741600s  INFO prepare_target{force=false package_id=form_urlencoded v1.2.3 target="form_urlencoded"}: cargo::core::compiler::fingerprint: fingerprint error for form_urlencoded v1.2.3/Check { test: false }/TargetInner { tested: false, ..: lib_target("form_urlencoded", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\form_urlencoded-1.2.3\\src\\lib.rs", Edition2018) }
+   0.825773300s  INFO prepare_target{force=false package_id=form_urlencoded v1.2.3 target="form_urlencoded"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\form_urlencoded-a3ac9945723c5dd3\lib-form_urlencoded`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.826746600s  INFO prepare_target{force=false package_id=idna v1.1.0 target="idna"}: cargo::core::compiler::fingerprint: fingerprint error for idna v1.1.0/Check { test: false }/TargetInner { doctest: false, ..: lib_target("idna", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\idna-1.1.0\\src\\lib.rs", Edition2018) }
+   0.826777300s  INFO prepare_target{force=false package_id=idna v1.1.0 target="idna"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\idna-a21cf06d593616f3\lib-idna`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.828102800s  INFO prepare_target{force=false package_id=idna_adapter v1.2.2 target="idna_adapter"}: cargo::core::compiler::fingerprint: fingerprint error for idna_adapter v1.2.2/Check { test: false }/TargetInner { ..: lib_target("idna_adapter", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\idna_adapter-1.2.2\\src\\lib.rs", Edition2024) }
+   0.828131300s  INFO prepare_target{force=false package_id=idna_adapter v1.2.2 target="idna_adapter"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\idna_adapter-6c39d0b993dc1440\lib-idna_adapter`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.829927700s  INFO prepare_target{force=false package_id=icu_normalizer v2.4.0 target="icu_normalizer"}: cargo::core::compiler::fingerprint: fingerprint error for icu_normalizer v2.4.0/Check { test: false }/TargetInner { ..: lib_target("icu_normalizer", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_normalizer-2.4.0\\src\\lib.rs", Edition2024) }
+   0.829966700s  INFO prepare_target{force=false package_id=icu_normalizer v2.4.0 target="icu_normalizer"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_normalizer-7779323b38d5f927\lib-icu_normalizer`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_libgit2_prerelease
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: git_midx_writer_dump
+  24: git_filter_source_repo
+  25: git_midx_writer_dump
+  26: BaseThreadInitThunk
+  27: RtlUserThreadStart
+   0.831018400s  INFO prepare_target{force=false package_id=icu_collections v2.4.0 target="icu_collections"}: cargo::core::compiler::fingerprint: fingerprint error for icu_collections v2.4.0/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_collections", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_collections-2.4.0\\src\\lib.rs", Edition2024) }
+   0.831048600s  INFO prepare_target{force=false package_id=icu_collections v2.4.0 target="icu_collections"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_collections-087c580e35dc87d0\lib-icu_collections`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.832203400s  INFO prepare_target{force=false package_id=potential_utf v0.1.6 target="potential_utf"}: cargo::core::compiler::fingerprint: fingerprint error for potential_utf v0.1.6/Check { test: false }/TargetInner { ..: lib_target("potential_utf", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\potential_utf-0.1.6\\src\\lib.rs", Edition2021) }
+   0.832231900s  INFO prepare_target{force=false package_id=potential_utf v0.1.6 target="potential_utf"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\potential_utf-8f7ca5afb94068ca\lib-potential_utf`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_libgit2_prerelease
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: git_midx_writer_dump
+  26: git_filter_source_repo
+  27: git_midx_writer_dump
+  28: BaseThreadInitThunk
+  29: RtlUserThreadStart
+   0.833916000s  INFO prepare_target{force=false package_id=zerovec v0.11.9 target="zerovec"}: cargo::core::compiler::fingerprint: fingerprint error for zerovec v0.11.9/Check { test: false }/TargetInner { benched: false, ..: lib_target("zerovec", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\zerovec-0.11.9\\src\\lib.rs", Edition2021) }
+   0.833942900s  INFO prepare_target{force=false package_id=zerovec v0.11.9 target="zerovec"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\zerovec-92765dccd66ec181\lib-zerovec`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_libgit2_prerelease
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: git_midx_writer_dump
+  27: git_filter_source_repo
+  28: git_midx_writer_dump
+  29: BaseThreadInitThunk
+  30: RtlUserThreadStart
+   0.835097800s  INFO prepare_target{force=false package_id=yoke v0.8.4 target="yoke"}: cargo::core::compiler::fingerprint: fingerprint error for yoke v0.8.4/Check { test: false }/TargetInner { ..: lib_target("yoke", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\yoke-0.8.4\\src\\lib.rs", Edition2021) }
+   0.835122100s  INFO prepare_target{force=false package_id=yoke v0.8.4 target="yoke"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\yoke-3e8e79c9633518df\lib-yoke`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_filter_source_repo
+  22: git_libgit2_prerelease
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: <unknown>
+  27: git_midx_writer_dump
+  28: git_filter_source_repo
+  29: git_midx_writer_dump
+  30: BaseThreadInitThunk
+  31: RtlUserThreadStart
+   0.837118000s  INFO prepare_target{force=false package_id=stable_deref_trait v1.2.1 target="stable_deref_trait"}: cargo::core::compiler::fingerprint: fingerprint error for stable_deref_trait v1.2.1/Check { test: false }/TargetInner { ..: lib_target("stable_deref_trait", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\stable_deref_trait-1.2.1\\src\\lib.rs", Edition2015) }
+   0.837144100s  INFO prepare_target{force=false package_id=stable_deref_trait v1.2.1 target="stable_deref_trait"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\stable_deref_trait-05a572b0b8958ac6\lib-stable_deref_trait`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_filter_source_repo
+  22: git_filter_source_repo
+  23: git_libgit2_prerelease
+  24: <unknown>
+  25: <unknown>
+  26: <unknown>
+  27: <unknown>
+  28: git_midx_writer_dump
+  29: git_filter_source_repo
+  30: git_midx_writer_dump
+  31: BaseThreadInitThunk
+  32: RtlUserThreadStart
+   0.838136100s  INFO prepare_target{force=false package_id=zerofrom v0.1.8 target="zerofrom"}: cargo::core::compiler::fingerprint: fingerprint error for zerofrom v0.1.8/Check { test: false }/TargetInner { ..: lib_target("zerofrom", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\zerofrom-0.1.8\\src\\lib.rs", Edition2021) }
+   0.838161500s  INFO prepare_target{force=false package_id=zerofrom v0.1.8 target="zerofrom"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\zerofrom-9f975303ca480ab4\lib-zerofrom`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_filter_source_repo
+  22: git_filter_source_repo
+  23: git_libgit2_prerelease
+  24: <unknown>
+  25: <unknown>
+  26: <unknown>
+  27: <unknown>
+  28: git_midx_writer_dump
+  29: git_filter_source_repo
+  30: git_midx_writer_dump
+  31: BaseThreadInitThunk
+  32: RtlUserThreadStart
+   0.839032700s  INFO prepare_target{force=false package_id=utf8_iter v1.1.0 target="utf8_iter"}: cargo::core::compiler::fingerprint: fingerprint error for utf8_iter v1.1.0/Check { test: false }/TargetInner { ..: lib_target("utf8_iter", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\utf8_iter-1.1.0\\src\\lib.rs", Edition2021) }
+   0.839055800s  INFO prepare_target{force=false package_id=utf8_iter v1.1.0 target="utf8_iter"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\utf8_iter-07c548cfade6da65\lib-utf8_iter`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_libgit2_prerelease
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: git_midx_writer_dump
+  26: git_filter_source_repo
+  27: git_midx_writer_dump
+  28: BaseThreadInitThunk
+  29: RtlUserThreadStart
+   0.840268400s  INFO prepare_target{force=false package_id=utf_types v1.0.0 target="utf_types"}: cargo::core::compiler::fingerprint: fingerprint error for utf_types v1.0.0/Check { test: false }/TargetInner { ..: lib_target("utf_types", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\utf_types-1.0.0\\src\\lib.rs", Edition2021) }
+   0.840300400s  INFO prepare_target{force=false package_id=utf_types v1.0.0 target="utf_types"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\utf_types-a4f9e777743d0fb8\lib-utf_types`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_libgit2_prerelease
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: git_midx_writer_dump
+  27: git_filter_source_repo
+  28: git_midx_writer_dump
+  29: BaseThreadInitThunk
+  30: RtlUserThreadStart
+   0.841302000s  INFO prepare_target{force=false package_id=icu_normalizer_data v2.4.0 target="icu_normalizer_data"}: cargo::core::compiler::fingerprint: fingerprint error for icu_normalizer_data v2.4.0/Check { test: false }/TargetInner { ..: lib_target("icu_normalizer_data", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_normalizer_data-2.4.0\\src\\lib.rs", Edition2024) }
+   0.841417000s  INFO prepare_target{force=false package_id=icu_normalizer_data v2.4.0 target="icu_normalizer_data"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_normalizer_data-1df147b98fe431ef\lib-icu_normalizer_data`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.842707200s  INFO prepare_target{force=false package_id=icu_provider v2.4.0 target="icu_provider"}: cargo::core::compiler::fingerprint: fingerprint error for icu_provider v2.4.0/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_provider", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_provider-2.4.0\\src\\lib.rs", Edition2024) }
+   0.842733200s  INFO prepare_target{force=false package_id=icu_provider v2.4.0 target="icu_provider"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_provider-5ee93115dc80866a\lib-icu_provider`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.843846200s  INFO prepare_target{force=false package_id=icu_locale_core v2.4.0 target="icu_locale_core"}: cargo::core::compiler::fingerprint: fingerprint error for icu_locale_core v2.4.0/Check { test: false }/TargetInner { benched: false, ..: lib_target("icu_locale_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_locale_core-2.4.0\\src\\lib.rs", Edition2024) }
+   0.843871200s  INFO prepare_target{force=false package_id=icu_locale_core v2.4.0 target="icu_locale_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_locale_core-3bff2fafcd542726\lib-icu_locale_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_libgit2_prerelease
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: git_midx_writer_dump
+  26: git_filter_source_repo
+  27: git_midx_writer_dump
+  28: BaseThreadInitThunk
+  29: RtlUserThreadStart
+   0.844809500s  INFO prepare_target{force=false package_id=litemap v0.8.3 target="litemap"}: cargo::core::compiler::fingerprint: fingerprint error for litemap v0.8.3/Check { test: false }/TargetInner { benched: false, ..: lib_target("litemap", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\litemap-0.8.3\\src\\lib.rs", Edition2021) }
+   0.844834000s  INFO prepare_target{force=false package_id=litemap v0.8.3 target="litemap"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\litemap-ca8047e00fb4ece5\lib-litemap`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_libgit2_prerelease
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: git_midx_writer_dump
+  27: git_filter_source_repo
+  28: git_midx_writer_dump
+  29: BaseThreadInitThunk
+  30: RtlUserThreadStart
+   0.846697600s  INFO prepare_target{force=false package_id=tinystr v0.8.5 target="tinystr"}: cargo::core::compiler::fingerprint: fingerprint error for tinystr v0.8.5/Check { test: false }/TargetInner { benched: false, ..: lib_target("tinystr", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tinystr-0.8.5\\src\\lib.rs", Edition2021) }
+   0.846724700s  INFO prepare_target{force=false package_id=tinystr v0.8.5 target="tinystr"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tinystr-79f1d6890c31c9fa\lib-tinystr`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_libgit2_prerelease
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: git_midx_writer_dump
+  27: git_filter_source_repo
+  28: git_midx_writer_dump
+  29: BaseThreadInitThunk
+  30: RtlUserThreadStart
+   0.847854100s  INFO prepare_target{force=false package_id=writeable v0.6.4 target="writeable"}: cargo::core::compiler::fingerprint: fingerprint error for writeable v0.6.4/Check { test: false }/TargetInner { benched: false, ..: lib_target("writeable", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\writeable-0.6.4\\src\\lib.rs", Edition2021) }
+   0.847878500s  INFO prepare_target{force=false package_id=writeable v0.6.4 target="writeable"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\writeable-adccb0b03b68c5bc\lib-writeable`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_filter_source_repo
+  21: git_libgit2_prerelease
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: <unknown>
+  26: git_midx_writer_dump
+  27: git_filter_source_repo
+  28: git_midx_writer_dump
+  29: BaseThreadInitThunk
+  30: RtlUserThreadStart
+   0.848887100s  INFO prepare_target{force=false package_id=zerotrie v0.2.5 target="zerotrie"}: cargo::core::compiler::fingerprint: fingerprint error for zerotrie v0.2.5/Check { test: false }/TargetInner { benched: false, ..: lib_target("zerotrie", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\zerotrie-0.2.5\\src\\lib.rs", Edition2021) }
+   0.848912100s  INFO prepare_target{force=false package_id=zerotrie v0.2.5 target="zerotrie"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\zerotrie-7b73693190b3fd10\lib-zerotrie`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_filter_source_repo
+  20: git_libgit2_prerelease
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: <unknown>
+  25: git_midx_writer_dump
+  26: git_filter_source_repo
+  27: git_midx_writer_dump
+  28: BaseThreadInitThunk
+  29: RtlUserThreadStart
+   0.850134500s  INFO prepare_target{force=false package_id=smallvec v1.16.6 target="smallvec"}: cargo::core::compiler::fingerprint: fingerprint error for smallvec v1.16.6/Check { test: false }/TargetInner { ..: lib_target("smallvec", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\smallvec-1.16.6\\src\\lib.rs", Edition2018) }
+   0.850158900s  INFO prepare_target{force=false package_id=smallvec v1.16.6 target="smallvec"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\smallvec-82c4de43121def37\lib-smallvec`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.851433200s  INFO prepare_target{force=false package_id=icu_properties v2.4.0 target="icu_properties"}: cargo::core::compiler::fingerprint: fingerprint error for icu_properties v2.4.0/Check { test: false }/TargetInner { ..: lib_target("icu_properties", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_properties-2.4.0\\src\\lib.rs", Edition2024) }
+   0.851458000s  INFO prepare_target{force=false package_id=icu_properties v2.4.0 target="icu_properties"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_properties-59bdaf5cbcdfd277\lib-icu_properties`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_libgit2_prerelease
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: git_midx_writer_dump
+  24: git_filter_source_repo
+  25: git_midx_writer_dump
+  26: BaseThreadInitThunk
+  27: RtlUserThreadStart
+   0.852388500s  INFO prepare_target{force=false package_id=icu_properties_data v2.4.0 target="icu_properties_data"}: cargo::core::compiler::fingerprint: fingerprint error for icu_properties_data v2.4.0/Check { test: false }/TargetInner { ..: lib_target("icu_properties_data", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\icu_properties_data-2.4.0\\src\\lib.rs", Edition2024) }
+   0.852418400s  INFO prepare_target{force=false package_id=icu_properties_data v2.4.0 target="icu_properties_data"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\icu_properties_data-4c28337e25c6af43\lib-icu_properties_data`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.853356300s  INFO prepare_target{force=false package_id=urlpattern v0.6.0 target="urlpattern"}: cargo::core::compiler::fingerprint: fingerprint error for urlpattern v0.6.0/Check { test: false }/TargetInner { ..: lib_target("urlpattern", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\urlpattern-0.6.0\\src\\lib.rs", Edition2024) }
+   0.853379300s  INFO prepare_target{force=false package_id=urlpattern v0.6.0 target="urlpattern"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\urlpattern-86a6915f92d55c88\lib-urlpattern`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.854219500s  INFO prepare_target{force=false package_id=walkdir v2.5.1 target="walkdir"}: cargo::core::compiler::fingerprint: fingerprint error for walkdir v2.5.1/Check { test: false }/TargetInner { ..: lib_target("walkdir", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\walkdir-2.5.1\\src\\lib.rs", Edition2018) }
+   0.854242000s  INFO prepare_target{force=false package_id=walkdir v2.5.1 target="walkdir"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\walkdir-10032a5041a4830a\lib-walkdir`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.854982500s  INFO prepare_target{force=false package_id=same-file v1.0.6 target="same_file"}: cargo::core::compiler::fingerprint: fingerprint error for same-file v1.0.6/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("same_file", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\same-file-1.0.6\\src\\lib.rs", Edition2018) }
+   0.855005100s  INFO prepare_target{force=false package_id=same-file v1.0.6 target="same_file"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\same-file-76bbcd0cf96e515d\lib-same_file`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.855958200s  INFO prepare_target{force=false package_id=winapi-util v0.1.11 target="winapi_util"}: cargo::core::compiler::fingerprint: fingerprint error for winapi-util v0.1.11/Check { test: false }/TargetInner { ..: lib_target("winapi_util", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\winapi-util-0.1.11\\src\\lib.rs", Edition2021) }
+   0.855983200s  INFO prepare_target{force=false package_id=winapi-util v0.1.11 target="winapi_util"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\winapi-util-a680a252d4cb48b9\lib-winapi_util`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.857160900s  INFO prepare_target{force=false package_id=webview2-com v0.39.1 target="webview2_com"}: cargo::core::compiler::fingerprint: fingerprint error for webview2-com v0.39.1/Check { test: false }/TargetInner { ..: lib_target("webview2_com", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\webview2-com-0.39.1\\src\\lib.rs", Edition2021) }
+   0.857184000s  INFO prepare_target{force=false package_id=webview2-com v0.39.1 target="webview2_com"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\webview2-com-fc7d6fe05a375410\lib-webview2_com`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.858439100s  INFO prepare_target{force=false package_id=webview2-com-sys v0.39.1 target="webview2_com_sys"}: cargo::core::compiler::fingerprint: fingerprint error for webview2-com-sys v0.39.1/Check { test: false }/TargetInner { ..: lib_target("webview2_com_sys", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\webview2-com-sys-0.39.1\\src\\lib.rs", Edition2021) }
+   0.858462300s  INFO prepare_target{force=false package_id=webview2-com-sys v0.39.1 target="webview2_com_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\webview2-com-sys-a616b447bc9e6fcd\lib-webview2_com_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.860225000s  INFO prepare_target{force=false package_id=windows v0.62.2 target="windows"}: cargo::core::compiler::fingerprint: fingerprint error for windows v0.62.2/Check { test: false }/TargetInner { tested: false, doctest: false, ..: lib_target("windows", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-0.62.2\\src\\lib.rs", Edition2021) }
+   0.860250200s  INFO prepare_target{force=false package_id=windows v0.62.2 target="windows"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-241cf3c40ce5358b\lib-windows`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.862018200s  INFO prepare_target{force=false package_id=windows-collections v0.3.2 target="windows_collections"}: cargo::core::compiler::fingerprint: fingerprint error for windows-collections v0.3.2/Check { test: false }/TargetInner { ..: lib_target("windows_collections", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-collections-0.3.2\\src\\lib.rs", Edition2021) }
+   0.862085900s  INFO prepare_target{force=false package_id=windows-collections v0.3.2 target="windows_collections"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-collections-f22153755132f253\lib-windows_collections`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.863558800s  INFO prepare_target{force=false package_id=windows-core v0.62.2 target="windows_core"}: cargo::core::compiler::fingerprint: fingerprint error for windows-core v0.62.2/Check { test: false }/TargetInner { ..: lib_target("windows_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-core-0.62.2\\src\\lib.rs", Edition2021) }
+   0.863585300s  INFO prepare_target{force=false package_id=windows-core v0.62.2 target="windows_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-core-aee89023804822c4\lib-windows_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_libgit2_prerelease
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: git_midx_writer_dump
+  24: git_filter_source_repo
+  25: git_midx_writer_dump
+  26: BaseThreadInitThunk
+  27: RtlUserThreadStart
+   0.864954400s  INFO prepare_target{force=false package_id=windows-result v0.4.1 target="windows_result"}: cargo::core::compiler::fingerprint: fingerprint error for windows-result v0.4.1/Check { test: false }/TargetInner { ..: lib_target("windows_result", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-result-0.4.1\\src\\lib.rs", Edition2021) }
+   0.864979900s  INFO prepare_target{force=false package_id=windows-result v0.4.1 target="windows_result"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-result-e4c4a13bc6e9a3b3\lib-windows_result`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.866112000s  INFO prepare_target{force=false package_id=windows-strings v0.5.1 target="windows_strings"}: cargo::core::compiler::fingerprint: fingerprint error for windows-strings v0.5.1/Check { test: false }/TargetInner { ..: lib_target("windows_strings", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-strings-0.5.1\\src\\lib.rs", Edition2021) }
+   0.866136100s  INFO prepare_target{force=false package_id=windows-strings v0.5.1 target="windows_strings"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-strings-81d3b65bc5546e6b\lib-windows_strings`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_filter_source_repo
+  19: git_libgit2_prerelease
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: <unknown>
+  24: git_midx_writer_dump
+  25: git_filter_source_repo
+  26: git_midx_writer_dump
+  27: BaseThreadInitThunk
+  28: RtlUserThreadStart
+   0.866972400s  INFO prepare_target{force=false package_id=windows-future v0.3.2 target="windows_future"}: cargo::core::compiler::fingerprint: fingerprint error for windows-future v0.3.2/Check { test: false }/TargetInner { ..: lib_target("windows_future", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-future-0.3.2\\src\\lib.rs", Edition2021) }
+   0.866996200s  INFO prepare_target{force=false package_id=windows-future v0.3.2 target="windows_future"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-future-4c07f990b753818b\lib-windows_future`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.868464400s  INFO prepare_target{force=false package_id=windows-threading v0.2.1 target="windows_threading"}: cargo::core::compiler::fingerprint: fingerprint error for windows-threading v0.2.1/Check { test: false }/TargetInner { ..: lib_target("windows_threading", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-threading-0.2.1\\src\\lib.rs", Edition2021) }
+   0.868489100s  INFO prepare_target{force=false package_id=windows-threading v0.2.1 target="windows_threading"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-threading-33cc9335ad4b9dfe\lib-windows_threading`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_filter_source_repo
+  18: git_libgit2_prerelease
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: <unknown>
+  23: git_midx_writer_dump
+  24: git_filter_source_repo
+  25: git_midx_writer_dump
+  26: BaseThreadInitThunk
+  27: RtlUserThreadStart
+   0.869925900s  INFO prepare_target{force=false package_id=windows-numerics v0.3.1 target="windows_numerics"}: cargo::core::compiler::fingerprint: fingerprint error for windows-numerics v0.3.1/Check { test: false }/TargetInner { ..: lib_target("windows_numerics", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-numerics-0.3.1\\src\\lib.rs", Edition2021) }
+   0.869950100s  INFO prepare_target{force=false package_id=windows-numerics v0.3.1 target="windows_numerics"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-numerics-c65afe0f4e20705f\lib-windows_numerics`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.871417900s  INFO prepare_target{force=false package_id=tauri-runtime-wry v2.13.0 target="tauri_runtime_wry"}: cargo::core::compiler::fingerprint: fingerprint error for tauri-runtime-wry v2.13.0/Check { test: false }/TargetInner { ..: lib_target("tauri_runtime_wry", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tauri-runtime-wry-2.13.0\\src\\lib.rs", Edition2024) }
+   0.871455000s  INFO prepare_target{force=false package_id=tauri-runtime-wry v2.13.0 target="tauri_runtime_wry"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tauri-runtime-wry-42507a3c4b52ced4\lib-tauri_runtime_wry`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.873204900s  INFO prepare_target{force=false package_id=softbuffer v0.4.8 target="softbuffer"}: cargo::core::compiler::fingerprint: fingerprint error for softbuffer v0.4.8/Check { test: false }/TargetInner { ..: lib_target("softbuffer", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\softbuffer-0.4.8\\src\\lib.rs", Edition2021) }
+   0.873228600s  INFO prepare_target{force=false package_id=softbuffer v0.4.8 target="softbuffer"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\softbuffer-9e3c0f82e23eaec4\lib-softbuffer`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.874238300s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint: fingerprint error for tracing v0.1.44/Check { test: false }/TargetInner { ..: lib_target("tracing", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tracing-0.1.44\\src\\lib.rs", Edition2018) }
+   0.874262100s  INFO prepare_target{force=false package_id=tracing v0.1.44 target="tracing"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tracing-bf510fd34f417534\lib-tracing`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.875510800s  INFO prepare_target{force=false package_id=pin-project-lite v0.2.19 target="pin_project_lite"}: cargo::core::compiler::fingerprint: fingerprint error for pin-project-lite v0.2.19/Check { test: false }/TargetInner { doc_scrape_examples: Disabled, ..: lib_target("pin_project_lite", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\pin-project-lite-0.2.19\\src\\lib.rs", Edition2018) }
+   0.875534600s  INFO prepare_target{force=false package_id=pin-project-lite v0.2.19 target="pin_project_lite"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\pin-project-lite-00205515e605eb28\lib-pin_project_lite`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.876450400s  INFO prepare_target{force=false package_id=tracing-core v0.1.36 target="tracing_core"}: cargo::core::compiler::fingerprint: fingerprint error for tracing-core v0.1.36/Check { test: false }/TargetInner { ..: lib_target("tracing_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tracing-core-0.1.36\\src\\lib.rs", Edition2018) }
+   0.876473700s  INFO prepare_target{force=false package_id=tracing-core v0.1.36 target="tracing_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tracing-core-1fd37b112c78d496\lib-tracing_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.877741200s  INFO prepare_target{force=false package_id=tao v0.38.0 target="tao"}: cargo::core::compiler::fingerprint: fingerprint error for tao v0.38.0/Check { test: false }/TargetInner { ..: lib_target("tao", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tao-0.38.0\\src\\lib.rs", Edition2021) }
+   0.877765700s  INFO prepare_target{force=false package_id=tao v0.38.0 target="tao"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tao-6f874b3cbe2b4fd7\lib-tao`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.879839300s  INFO prepare_target{force=false package_id=libc v0.2.191 target="libc"}: cargo::core::compiler::fingerprint: fingerprint error for libc v0.2.191/Check { test: false }/TargetInner { ..: lib_target("libc", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\libc-0.2.191\\src\\lib.rs", Edition2021) }
+   0.879864500s  INFO prepare_target{force=false package_id=libc v0.2.191 target="libc"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\libc-e78b47e48df4499c\lib-libc`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.880882200s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot v0.12.5/Check { test: false }/TargetInner { ..: lib_target("parking_lot", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\parking_lot-0.12.5\\src\\lib.rs", Edition2021) }
+   0.880906500s  INFO prepare_target{force=false package_id=parking_lot v0.12.5 target="parking_lot"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\parking_lot-34386ffce20179ea\lib-parking_lot`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.881885300s  INFO prepare_target{force=false package_id=lock_api v0.4.14 target="lock_api"}: cargo::core::compiler::fingerprint: fingerprint error for lock_api v0.4.14/Check { test: false }/TargetInner { ..: lib_target("lock_api", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\lock_api-0.4.14\\src\\lib.rs", Edition2021) }
+   0.881910900s  INFO prepare_target{force=false package_id=lock_api v0.4.14 target="lock_api"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\lock_api-1bd5d45b0bb27536\lib-lock_api`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.882671500s  INFO prepare_target{force=false package_id=scopeguard v1.2.0 target="scopeguard"}: cargo::core::compiler::fingerprint: fingerprint error for scopeguard v1.2.0/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("scopeguard", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\scopeguard-1.2.0\\src\\lib.rs", Edition2015) }
+   0.882694600s  INFO prepare_target{force=false package_id=scopeguard v1.2.0 target="scopeguard"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\scopeguard-bb55c1c7455d51c0\lib-scopeguard`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_filter_source_repo
+  17: git_libgit2_prerelease
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: <unknown>
+  22: git_midx_writer_dump
+  23: git_filter_source_repo
+  24: git_midx_writer_dump
+  25: BaseThreadInitThunk
+  26: RtlUserThreadStart
+   0.883606200s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint: fingerprint error for parking_lot_core v0.9.12/Check { test: false }/TargetInner { ..: lib_target("parking_lot_core", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\parking_lot_core-0.9.12\\src\\lib.rs", Edition2021) }
+   0.883629900s  INFO prepare_target{force=false package_id=parking_lot_core v0.9.12 target="parking_lot_core"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\parking_lot_core-33d6a32efe2fe8a4\lib-parking_lot_core`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.884637300s  INFO prepare_target{force=false package_id=unicode-segmentation v1.13.3 target="unicode_segmentation"}: cargo::core::compiler::fingerprint: fingerprint error for unicode-segmentation v1.13.3/Check { test: false }/TargetInner { ..: lib_target("unicode_segmentation", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\unicode-segmentation-1.13.3\\src\\lib.rs", Edition2018) }
+   0.884660900s  INFO prepare_target{force=false package_id=unicode-segmentation v1.13.3 target="unicode_segmentation"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\unicode-segmentation-3441a6c2017b632b\lib-unicode_segmentation`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.885390400s  INFO prepare_target{force=false package_id=windows-version v0.1.7 target="windows_version"}: cargo::core::compiler::fingerprint: fingerprint error for windows-version v0.1.7/Check { test: false }/TargetInner { ..: lib_target("windows_version", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-version-0.1.7\\src\\lib.rs", Edition2021) }
+   0.885412700s  INFO prepare_target{force=false package_id=windows-version v0.1.7 target="windows_version"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\windows-version-7c78898156d2d595\lib-windows_version`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.887237700s  INFO prepare_target{force=false package_id=wry v0.58.2 target="wry"}: cargo::core::compiler::fingerprint: fingerprint error for wry v0.58.2/Check { test: false }/TargetInner { ..: lib_target("wry", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\wry-0.58.2\\src\\lib.rs", Edition2024) }
+   0.887261400s  INFO prepare_target{force=false package_id=wry v0.58.2 target="wry"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\wry-5d7ef1bffa757087\lib-wry`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.889233600s  INFO prepare_target{force=false package_id=tokio v1.54.1 target="tokio"}: cargo::core::compiler::fingerprint: fingerprint error for tokio v1.54.1/Check { test: false }/TargetInner { ..: lib_target("tokio", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\tokio-1.54.1\\src\\lib.rs", Edition2021) }
+   0.889258000s  INFO prepare_target{force=false package_id=tokio v1.54.1 target="tokio"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\tokio-600416d15dbcae0b\lib-tokio`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.890329100s  INFO prepare_target{force=false package_id=window-vibrancy v0.8.1 target="window_vibrancy"}: cargo::core::compiler::fingerprint: fingerprint error for window-vibrancy v0.8.1/Check { test: false }/TargetInner { ..: lib_target("window_vibrancy", ["lib"], "C:\\Users\\rabbi\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\window-vibrancy-0.8.1\\src\\lib.rs", Edition2021) }
+   0.890352600s  INFO prepare_target{force=false package_id=window-vibrancy v0.8.1 target="window_vibrancy"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\window-vibrancy-9df4e59882883ce7\lib-window_vibrancy`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.891411500s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow_ui_lib"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)/Check { test: true }/TargetInner { ..: lib_target("isoflow_ui_lib", ["staticlib", "cdylib", "rlib"], "J:\\IsoFlow-rs\\isoflow-ui\\src\\lib.rs", Edition2021) }
+   0.891435600s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow_ui_lib"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-ui-5b37844c65ac661c\test-lib-isoflow_ui_lib`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.893780400s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow-ui"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)/Check { test: false }/TargetInner { name: "isoflow-ui", doc: true, ..: with_path("J:\\IsoFlow-rs\\isoflow-ui\\src\\main.rs", Edition2021) }
+   0.893803700s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow-ui"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-ui-22ddbba318cdbb50\bin-isoflow-ui`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.896930400s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow-ui"}: cargo::core::compiler::fingerprint: fingerprint error for isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)/Check { test: true }/TargetInner { name: "isoflow-ui", doc: true, ..: with_path("J:\\IsoFlow-rs\\isoflow-ui\\src\\main.rs", Edition2021) }
+   0.896955500s  INFO prepare_target{force=false package_id=isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui) target="isoflow-ui"}: cargo::core::compiler::fingerprint:     err: failed to read `J:\IsoFlow-rs\target\debug\.fingerprint\isoflow-ui-105ae28a39c6ed22\test-bin-isoflow-ui`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking windows-link v0.2.1
+    Checking stable_deref_trait v1.2.1
+    Checking serde_core v1.0.229
+    Checking memchr v2.8.3
+    Checking writeable v0.6.4
+    Checking litemap v0.8.3
+    Checking utf_types v1.0.0
+    Checking zerofrom v0.1.8
+    Checking smallvec v1.16.6
+    Checking icu_normalizer_data v2.4.0
+    Checking icu_properties_data v2.4.0
+    Checking itoa v1.0.19
+    Checking zmij v1.0.23
+    Checking percent-encoding v2.3.2
+    Checking powerfmt v0.2.1
+    Checking time-core v0.1.9
+    Checking num-conv v0.2.2
+    Checking deranged v0.5.9
+    Checking thiserror v2.0.21
+    Checking regex-syntax v0.8.12
+    Checking raw-window-handle v0.6.2
+    Checking alloc-no-stdlib v3.0.0
+    Checking bytes v1.12.2
+    Checking windows-strings v0.5.1
+    Checking windows-result v0.4.1
+    Checking yoke v0.8.4
+    Checking windows-sys v0.61.2
+    Checking windows-threading v0.2.1
+    Checking typeid v1.0.3
+    Checking fnv v1.0.7
+    Checking equivalent v1.0.3
+    Checking form_urlencoded v1.2.3
+    Checking hashbrown v0.17.2
+    Checking alloc-stdlib v0.3.0
+    Checking utf8_iter v1.1.0
+    Checking siphasher v1.0.4
+    Checking web-time v1.1.0
+    Checking winnow v1.0.5
+    Checking cfg-if v1.0.5
+    Checking crossbeam-utils v0.8.23
+    Checking windows-version v0.1.7
+    Checking windows-core v0.62.2
+    Checking log v0.4.35
+    Checking pin-project-lite v0.2.19
+    Checking dunce v1.0.5
+    Checking scopeguard v1.2.0
+    Checking aho-corasick v1.1.5
+    Checking zerovec v0.11.9
+    Checking zerotrie v0.2.5
+    Checking brotli-decompressor v6.4.2
+    Checking quick-xml v0.42.0
+    Checking base64 v0.23.1
+    Checking toml_writer v1.2.0+spec-1.1.0
+    Checking phf_shared v0.14.0
+    Checking parking_lot_core v0.9.12
+    Checking http v1.6.0
+    Checking anyhow v1.0.105
+    Checking semver v1.0.28
+    Checking lock_api v0.4.14
+    Checking tracing-core v0.1.36
+    Checking toml_parser v1.1.7+spec-1.1.0
+    Checking ctor v1.0.14
+    Checking indexmap v2.14.2
+    Checking phf v0.14.0
+    Checking crossbeam-channel v0.5.17
+    Checking windows-numerics v0.3.1
+    Checking windows-future v0.3.2
+    Checking windows-collections v0.3.2
+    Checking glob v0.3.4
+    Checking windows-link v0.101.0
+    Checking tinystr v0.8.5
+    Checking potential_utf v0.1.6
+    Checking time v0.3.55
+    Checking parking_lot v0.12.5
+    Checking libc v0.2.191
+    Checking option-ext v0.2.0
+    Checking unicode-segmentation v1.13.3
+    Checking tracing v0.1.44
+    Checking getrandom v0.3.4
+    Checking windows-sys v0.101.0
+    Checking tokio v1.54.1
+    Checking mime v0.3.18
+   Compiling isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)
+    Checking icu_collections v2.4.0
+    Checking isoflow-cli v0.1.0 (J:\IsoFlow-rs\isoflow-cli)
+    Checking icu_locale_core v2.4.0
+    Checking isoflow-core v0.1.0 (J:\IsoFlow-rs\isoflow-core)
+error: failed to run custom build command for `isoflow-ui v0.1.0 (J:\IsoFlow-rs\isoflow-ui)`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `J:\IsoFlow-rs\target\debug\build\isoflow-ui-ecc868c7e962ec96\build-script-build` (exit code: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=TAURI_CONFIG
+  cargo:rustc-check-cfg=cfg(desktop)
+  cargo:rustc-cfg=desktop
+  cargo:rustc-check-cfg=cfg(mobile)
+  cargo:rerun-if-changed=J:\IsoFlow-rs\isoflow-ui\tauri.conf.json
+  relative URL without a base: "../docs/index.html"
+warning: build failed, waiting for other jobs to finish...
+    Checking regex-automata v0.4.19
+    Checking brotli v9.1.5
+    Checking windows v0.62.2
+    Checking serde v1.0.229
+    Checking serde_json v1.0.154
+    Checking uuid v1.29.3
+    Checking bitflags v2.13.2
+    Checking serde_spanned v1.1.3
+    Checking erased-serde v0.4.11
+    Checking toml_datetime v1.1.3+spec-1.1.0
+    Checking serde_with v3.25.0
+    Checking toml v1.2.3+spec-1.1.0
+    Checking cfb v0.14.0
+    Checking icu_provider v2.4.0
+    Checking dpi v0.1.2
+    Checking keyboard-types v0.8.3
+    Checking serde-untagged v0.1.9
+    Checking icu_normalizer v2.4.0
+    Checking icu_properties v2.4.0
+    Checking jsonptr v0.8.2
+    Checking serialize-to-javascript v0.1.2
+    Checking infer v0.22.0
+    Checking dirs-sys v0.5.0
+    Checking dirs v7.0.0
+    Checking plist v1.10.5
+    Checking cookie v0.18.3
+    Checking json-patch v5.0.0
+    Checking regex v1.13.2
+    Checking winapi-util v0.1.11
+    Checking softbuffer v0.4.8
+    Checking muda v0.22.1
+    Checking window-vibrancy v0.8.1
+    Checking same-file v1.0.6
+    Checking walkdir v2.5.1
+    Checking idna_adapter v1.2.2
+    Checking idna v1.1.0
+    Checking url v2.5.9
+    Checking urlpattern v0.6.0
+    Checking tauri-utils v2.11.0
+    Checking webview2-com-sys v0.39.1
+    Checking tao v0.38.0
+    Checking webview2-com v0.39.1
+    Checking tauri-runtime v2.13.0
+    Checking wry v0.58.2
+    Checking tauri-runtime-wry v2.13.0
+    Checking tauri v2.13.0

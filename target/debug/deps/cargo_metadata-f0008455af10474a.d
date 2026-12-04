@@ -1,0 +1,11 @@
+J:\IsoFlow-rs\target\debug\deps\cargo_metadata-f0008455af10474a.d: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\dependency.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\diagnostic.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\errors.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\messages.rs
+
+J:\IsoFlow-rs\target\debug\deps\libcargo_metadata-f0008455af10474a.rlib: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\dependency.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\diagnostic.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\errors.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\messages.rs
+
+J:\IsoFlow-rs\target\debug\deps\libcargo_metadata-f0008455af10474a.rmeta: C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\lib.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\dependency.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\diagnostic.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\errors.rs C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\messages.rs
+
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\lib.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\dependency.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\diagnostic.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\errors.rs:
+C:\Users\rabbi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\cargo_metadata-0.23.1\src\messages.rs:
