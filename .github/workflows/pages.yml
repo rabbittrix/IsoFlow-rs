@@ -50,6 +50,8 @@ jobs:
           mkdir -p _site/api
           cp -r target/doc/* _site/api/
           cp docs/api-index-redirect.html _site/api/index.html
+          cp docs/serve.json _site/serve.json
+          cp docs/.nojekyll _site/.nojekyll
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

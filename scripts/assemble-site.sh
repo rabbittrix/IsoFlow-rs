@@ -18,8 +18,10 @@ cp -r docs/badges _site/badges
 mkdir -p _site/api
 cp -r target/doc/* _site/api/
 cp docs/api-index-redirect.html _site/api/index.html
+cp docs/serve.json _site/serve.json
+cp docs/.nojekyll _site/.nojekyll
 
 echo ""
 echo "Site ready: ${ROOT}/_site"
-echo "Run: npx --yes serve _site -p 1430"
+echo "Run: ./scripts/serve-site.sh"
 echo "API:  http://127.0.0.1:1430/api/"
