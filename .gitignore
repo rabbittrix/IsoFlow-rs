@@ -1,0 +1,55 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Backup & swap
+*~
+*.swp
+*.swo
+
+# IDE & editors
+.idea/
+*.iml
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.code-workspace
+
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test & coverage
+/coverage/
+*.profraw
+*.profdata
+lcov.info
+tarpaulin-report.html
+
+# Tauri / frontend (when UI assets are added)
+node_modules/
+dist/
+build/
+isoflow-ui/gen/
+isoflow-ui/WixTools/
+
+# Package manager locks (optional frontends; keep Cargo.lock committed)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# MSVC / local debug artifacts
+*.exp
+*.lib
+*.ilk
