@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IsoFlow-rs — privacy-first, high-performance ISO 20022 message validation. Entirely local. No network calls." />
+  <title>IsoFlow-rs | Privacy-First Financial Message Validation</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #0f172a;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #60a5fa;
+      --success: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(59, 130, 246, 0.15), transparent),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+      text-align: center;
+    }
+
+  img.logo {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 1.5rem;
+      filter: drop-shadow(0 8px 24px rgba(59, 130, 246, 0.35));
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      font-size: 1.125rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .pill span.dot {
+      width: 8px;
+      height: 8px;
+      background: var(--success);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--success);
+    }
+
+    .features {
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .features h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .features ul {
+      list-style: none;
+    }
+
+    .features li {
+      padding: 0.5rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .features li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.85rem;
+      width: 6px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.9rem 2rem;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
+    }
+
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(59, 130, 246, 0.5);
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img class="logo" src="logo.svg" alt="IsoFlow-rs logo" width="120" height="120" />
+    <h1>IsoFlow-rs</h1>
+    <p class="tagline">
+      Privacy-first, high-performance ISO 20022 message validator for modern financial engineering.
+      Validate and parse financial messages entirely on your machine—no cloud, no telemetry.
+    </p>
+    <div class="pill" aria-label="Status">
+      <span class="dot" aria-hidden="true"></span>
+      Open source · MIT OR Apache-2.0
+    </div>
+
+    <section class="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">Built for engineers</h2>
+      <ul>
+        <li>Local validation of ISO 20022 XML and related financial message formats</li>
+        <li>Rust core library for CLI, desktop UI, and CI pipelines</li>
+        <li>Zero external network calls during validation</li>
+        <li>Designed for clippy-clean, production-grade Rust workflows</li>
+      </ul>
+    </section>
+
+    <a
+      class="cta"
+      href="https://github.com/rabbittrix/IsoFlow-rs"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      View on GitHub
+    </a>
+
+    <footer>
+      <p>
+        By <a href="mailto:rabbittrix@hotmail.com">Roberto de Souza</a>
+        · <a href="https://github.com/rabbittrix/IsoFlow-rs">rabbittrix/IsoFlow-rs</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
