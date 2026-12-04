@@ -6,172 +6,55 @@
   <meta name="description" content="IsoFlow-rs — privacy-first, high-performance ISO 20022 message validation. Entirely local. No network calls." />
   <title>IsoFlow-rs | Privacy-First Financial Message Validation</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #0f172a;
-      --border: #1e293b;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #3b82f6;
-      --accent-hover: #60a5fa;
-      --success: #22c55e;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(59, 130, 246, 0.15), transparent),
-        var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      line-height: 1.6;
-    }
-
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 4rem;
-      text-align: center;
-    }
-
-  img.logo {
-      width: 120px;
-      height: 120px;
-      margin-bottom: 1.5rem;
-      filter: drop-shadow(0 8px 24px rgba(59, 130, 246, 0.35));
-    }
-
-    h1 {
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    .tagline {
-      font-size: 1.125rem;
-      color: var(--muted);
-      margin-bottom: 2rem;
-      max-width: 540px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.8125rem;
-      color: var(--muted);
-      margin-bottom: 2rem;
-    }
-
-    .pill span.dot {
-      width: 8px;
-      height: 8px;
-      background: var(--success);
-      border-radius: 50%;
-      box-shadow: 0 0 8px var(--success);
-    }
-
-    .features {
-      text-align: left;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem 1.75rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .features h2 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 1rem;
-    }
-
-    .features ul {
-      list-style: none;
-    }
-
-    .features li {
-      padding: 0.5rem 0;
-      padding-left: 1.5rem;
-      position: relative;
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-
-    .features li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 0.85rem;
-      width: 6px;
-      height: 6px;
-      background: var(--accent);
-      border-radius: 50%;
-    }
-
-    .cta {
-      display: inline-block;
-      background: linear-gradient(135deg, #2563eb, #3b82f6);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 600;
-      padding: 0.9rem 2rem;
-      border-radius: 10px;
-      font-size: 1.05rem;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-      box-shadow: 0 4px 20px rgba(59, 130, 246, 0.4);
-    }
-
-    .cta:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(59, 130, 246, 0.5);
-    }
-
-    footer {
-      margin-top: 3rem;
-      font-size: 0.8125rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: var(--accent-hover);
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="wrap">
-    <img class="logo" src="logo.svg" alt="IsoFlow-rs logo" width="120" height="120" />
+  <main class="wrap center">
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="active">Home</a>
+      <a href="examples.html">Examples &amp; Playground</a>
+      <a href="api/">API Docs</a>
+      <a href="https://github.com/rabbittrix/IsoFlow-rs" rel="noopener noreferrer" target="_blank">GitHub</a>
+    </nav>
+
+    <img class="logo" src="logo.svg" alt="IsoFlow-rs logo" width="108" height="108" />
     <h1>IsoFlow-rs</h1>
     <p class="tagline">
       Privacy-first, high-performance ISO 20022 message validator for modern financial engineering.
       Validate and parse financial messages entirely on your machine—no cloud, no telemetry.
     </p>
+
+    <div class="badges" aria-label="Project badges">
+      <a href="https://www.rust-lang.org/" rel="noopener noreferrer" target="_blank"><img src="badges/rust.svg" alt="Rust 2021" width="92" height="20" /></a>
+      <a href="https://github.com/rabbittrix/IsoFlow-rs/blob/main/LICENSE" rel="noopener noreferrer" target="_blank"><img src="badges/license.svg" alt="MIT/Apache-2.0" width="152" height="20" /></a>
+      <a href="https://github.com/rabbittrix/IsoFlow-rs/actions" rel="noopener noreferrer" target="_blank"><img src="badges/ci.svg" alt="CI passing" width="54" height="20" /></a>
+    </div>
+
     <div class="pill" aria-label="Status">
       <span class="dot" aria-hidden="true"></span>
       Open source · MIT OR Apache-2.0
     </div>
 
-    <section class="features" aria-labelledby="features-heading">
+    <section class="card install" aria-labelledby="install-heading">
+      <h2 id="install-heading">Install CLI</h2>
+      <div class="install-box">
+        <div class="install-header">
+          <div class="install-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="install-label">Terminal</span>
+          <button type="button" class="copy-btn" id="copy-install" aria-label="Copy install command">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v12h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z"/></svg>
+            Copy
+          </button>
+        </div>
+        <div class="install-body">
+          <code id="install-command">cargo install --git https://github.com/rabbittrix/IsoFlow-rs.git isoflow-cli</code>
+        </div>
+      </div>
+      <p class="install-note">From a local clone: <code>cargo install --path isoflow-cli</code></p>
+    </section>
+
+    <section class="card features" aria-labelledby="features-heading">
       <h2 id="features-heading">Built for engineers</h2>
       <ul>
         <li>Local validation of ISO 20022 XML and related financial message formats</li>
@@ -181,14 +64,11 @@
       </ul>
     </section>
 
-    <a
-      class="cta"
-      href="https://github.com/rabbittrix/IsoFlow-rs"
-      rel="noopener noreferrer"
-      target="_blank"
-    >
-      View on GitHub
-    </a>
+    <div class="btn-row">
+      <a class="cta" href="https://github.com/rabbittrix/IsoFlow-rs" rel="noopener noreferrer" target="_blank">View on GitHub</a>
+      <a class="cta cta-secondary" href="api/">API Docs</a>
+      <a class="cta cta-secondary" href="examples.html">Examples &amp; Playground</a>
+    </div>
 
     <footer>
       <p>
@@ -197,5 +77,38 @@
       </p>
     </footer>
   </main>
+  <script>
+    (function () {
+      var btn = document.getElementById("copy-install");
+      var code = document.getElementById("install-command");
+      if (!btn || !code) return;
+      var defaultHtml = btn.innerHTML;
+      btn.addEventListener("click", function () {
+        var text = code.textContent.trim();
+        function onSuccess() {
+          btn.classList.add("copied");
+          btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg> Copied!';
+          setTimeout(function () {
+            btn.classList.remove("copied");
+            btn.innerHTML = defaultHtml;
+          }, 2000);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(onSuccess).catch(fallback);
+        } else {
+          fallback();
+        }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          onSuccess();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

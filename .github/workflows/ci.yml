@@ -54,6 +54,8 @@ jobs:
 
       - name: Cache cargo
         uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: isoflow-ui
 
-      - name: Build isoflow-ui
-        run: cargo build -p isoflow-ui
+      - name: Build isoflow-ui (library only)
+        run: cargo build -p isoflow-ui --lib

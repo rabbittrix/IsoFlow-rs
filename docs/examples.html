@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IsoFlow-rs interactive validation playground — client-side only, no network." />
+  <title>Examples &amp; Playground | IsoFlow-rs</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+  <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="examples.html" class="active">Examples &amp; Playground</a>
+      <a href="api/">API Docs</a>
+      <a href="https://github.com/rabbittrix/IsoFlow-rs" rel="noopener noreferrer" target="_blank">GitHub</a>
+    </nav>
+
+    <header class="center" style="margin-bottom: 1.5rem;">
+      <img class="logo" src="logo.svg" alt="" width="72" height="72" />
+      <h1>Examples &amp; Playground</h1>
+      <p class="tagline">Simulated local validation in your browser—no WASM, no servers, no network calls.</p>
+    </header>
+
+    <section class="card" aria-labelledby="sandbox-heading">
+      <h2 id="sandbox-heading">Message sandbox</h2>
+      <div class="sample-tabs" role="tablist" aria-label="Sample messages">
+        <button type="button" class="sample-tab active" data-sample="pacs008" role="tab">Valid pacs.008 XML</button>
+        <button type="button" class="sample-tab" data-sample="mt103" role="tab">Valid SWIFT MT103</button>
+        <button type="button" class="sample-tab" data-sample="invalid" role="tab">Invalid / malformed</button>
+      </div>
+      <label for="message-editor" class="install-label">Payload</label>
+      <textarea id="message-editor" class="editor" spellcheck="false" aria-label="Financial message payload"></textarea>
+      <button type="button" class="run-btn" id="run-validation">Run Local Validation</button>
+      <div id="validation-output" class="terminal-out" aria-live="polite">Ready — click Run Local Validation (no network requests).</div>
+      <p class="privacy-badge">🔒 Client-side heuristics aligned with <code>isoflow-cli</code> output · zero network I/O</p>
+    </section>
+
+    <div class="btn-row">
+      <a class="cta cta-secondary" href="index.html">← Back to Home</a>
+      <a class="cta cta-secondary" href="api/">API Docs</a>
+    </div>
+
+    <footer>
+      <p>IsoFlow-rs · Roberto de Souza</p>
+    </footer>
+  </main>
+  <script type="module">
+    import { initPlayground } from "./validator-sandbox.js";
+    initPlayground();
+  </script>
+</body>
+</html>
