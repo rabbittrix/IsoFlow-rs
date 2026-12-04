@@ -6,9 +6,11 @@
 
 **Privacy-first, high-performance ISO 20022 & MT/MX message validator for modern financial engineering.**
 
-[![Rust](https://img.shields.io/badge/rust-2021-orange.svg)](https://www.rust-lang.org/)
-[![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg)](LICENSE)
-[![CI](https://img.shields.io/badge/CI-passing-green.svg)]()
+<p align="center">
+  <a href="https://www.rust-lang.org/"><img src="docs/badges/rust.svg" alt="Rust 2021" height="20" /></a>
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="MIT/Apache-2.0" height="20" /></a>
+  <a href="https://github.com/rabbittrix/IsoFlow-rs/actions"><img src="docs/badges/ci.svg" alt="CI passing" height="20" /></a>
+</p>
 
 [Documentation](https://rabbittrix.github.io/IsoFlow-rs/) • [Report Bug](https://github.com/rabbittrix/IsoFlow-rs/issues) • [Request Feature](https://github.com/rabbittrix/IsoFlow-rs/issues)
 
@@ -208,8 +210,8 @@ For major changes, please open an issue first to discuss what you would like to 
 
 Licensed under either of:
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or http://www.apache.org/licenses/LICENSE-2.0)
-- MIT license ([LICENSE-MIT](LICENSE-MIT) or http://opensource.org/licenses/MIT)
+- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
+- MIT license ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
 
@@ -220,7 +222,7 @@ at your option.
 **Roberto de Souza**
 
 - 📧 **Email:** [rabbittrix@hotmail.com](mailto:rabbittrix@hotmail.com)
-- 🔗 **GitHub:** https://github.com/rabbittrix
+- 🔗 **GitHub:** <https://github.com/rabbittrix>
 
 <div align="center">
 

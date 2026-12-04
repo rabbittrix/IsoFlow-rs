@@ -10,7 +10,7 @@
 
 ---
 
-## 1. GitHub Pages setup (`/docs` folder)
+## 1. GitHub Pages setup (Actions + unified API docs)
 
 ### Step 1 — Stage site and docs
 
@@ -18,7 +18,7 @@ From the repository root (you run git; this is the recommended command list):
 
 ```bash
 git add docs/ logo.svg favicon.svg README.md LAUNCH_STRATEGY.md
-git add LICENSE-MIT LICENSE-APACHE .github/
+git add LICENSE-MIT LICENSE-APACHE .github/workflows/
 ```
 
 ### Step 2 — Commit and push
@@ -33,14 +33,14 @@ Use `master` instead of `main` if that is your default branch.
 ### Step 3 — Enable Pages in GitHub
 
 1. Open **Settings** → **Pages** on <https://github.com/rabbittrix/IsoFlow-rs>
-2. **Source:** Deploy from a branch
-3. **Branch:** `main` (or `master`) · **Folder:** `/docs`
-4. Save and wait 1–3 minutes
+2. **Source:** **GitHub Actions** (workflow: `.github/workflows/pages.yml`)
+3. Push to `main` and wait for the **GitHub Pages** workflow to finish
 
 ### Step 4 — Verify
 
-- <https://rabbittrix.github.io/IsoFlow-rs/> loads with logo and **View on GitHub**
-- README **Documentation** link matches this URL
+- <https://rabbittrix.github.io/IsoFlow-rs/> — landing page, install snippet, playground link
+- <https://rabbittrix.github.io/IsoFlow-rs/examples.html> — interactive sandbox
+- <https://rabbittrix.github.io/IsoFlow-rs/api/> — `cargo doc` output (`isoflow-core`)
 
 ---
 
