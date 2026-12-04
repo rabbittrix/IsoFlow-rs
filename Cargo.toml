@@ -16,7 +16,7 @@ description = "Privacy-first, high-performance ISO 20022 message validator"
 [workspace.dependencies]
 thiserror = "2"
 serde = { version = "1", features = ["derive"] }
-quick-xml = "0.37"
+quick-xml = { version = "0.37", features = ["serialize"] }
 clap = { version = "4", features = ["derive"] }
 colored = "3"
 tauri = { version = "2", features = [] }

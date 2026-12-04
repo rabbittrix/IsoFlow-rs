@@ -4,9 +4,12 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-authors.workspace = true
+authors = ["Roberto de Souza <rabbittrix@hotmail.com>"]
 repository.workspace = true
 homepage.workspace = true
 description = "Core library for IsoFlow-rs financial message validation"
 
 [dependencies]
+serde = { workspace = true }
+quick-xml = { workspace = true, features = ["serialize"] }
+thiserror = { workspace = true }
