@@ -73,29 +73,43 @@ fn validate_file(path: &Path) -> Result<(), RunError> {
 
 fn print_success(path: &Path, message: &FinancialMessage) {
     let file_label = path.display();
+    println!("{}", "✓ Validation Successful".green().bold());
     println!(
-        "{} {}",
-        "PASS".green().bold(),
-        format!("{file_label} is valid.").green()
+        "  {} {}",
+        "Format detected:".bright_black(),
+        format_detected(message).cyan()
     );
     println!(
-        "{} {}",
-        "Format".bright_black(),
-        format_label(message).cyan().bold()
+        "  {} {}",
+        "File path:".bright_black(),
+        file_label.to_string().white()
     );
     println!(
-        "{} {}",
-        "Privacy".bright_black(),
-        "validated locally (no network calls)".bright_black()
+        "  {} {}",
+        "Status:".bright_black(),
+        "Well-formed and structurally valid".green()
     );
 }
 
 fn print_failure(error: &RunError) {
-    let (headline, detail, hint) = error.report();
-    eprintln!("{} {}", "FAIL".red().bold(), headline.red().bold());
-    eprintln!("{} {}", "Reason".bright_black(), detail.red());
+    let (file_path, detail, hint) = error.report();
+    eprintln!("{}", "✗ Validation Failed".red().bold());
+    eprintln!(
+        "  {} {}",
+        "Error details:".bright_black(),
+        detail.red()
+    );
+    eprintln!(
+        "  {} {}",
+        "File path:".bright_black(),
+        file_path.red()
+    );
     if let Some(hint) = hint {
-        eprintln!("{} {}", "Hint".bright_black(), hint.yellow());
+        eprintln!(
+            "  {} {}",
+            "Hint:".bright_black(),
+            hint.yellow()
+        );
     }
 }
 
@@ -115,28 +129,39 @@ impl RunError {
     fn report(&self) -> (String, String, Option<String>) {
         match self {
             Self::Io { path, source } => {
-                let headline = format!("could not read {}", path.display());
+                let file_path = path.display().to_string();
                 let detail = source.to_string();
                 let hint = (source.kind() == ErrorKind::NotFound).then(|| {
-                    "file does not exist — try: cargo run -p isoflow-cli -- validate \
-                     examples/messages/pacs008-mx.xml"
-                        .to_owned()
+                    "try examples/messages/pacs008-mx.xml".to_owned()
                 });
-                (headline, detail, hint)
+                (file_path, detail, hint)
             }
             Self::Validation { path, source } => (
-                format!("validation failed for {}", path.display()),
-                source.to_string(),
+                path.display().to_string(),
+                format_validation_error(source),
                 None,
             ),
         }
     }
 }
 
-fn format_label(message: &FinancialMessage) -> &'static str {
-    match message {
-        FinancialMessage::Iso20022(_) => "ISO 20022 XML",
-        FinancialMessage::MxMessage(_) => "ISO 20022 MX",
-        FinancialMessage::MtMessage(_) => "SWIFT MT",
+fn format_detected(message: &FinancialMessage) -> String {
+    let (variant, message_type) = match message {
+        FinancialMessage::Iso20022(_) => ("Iso20022", "ISO 20022"),
+        FinancialMessage::MxMessage(_) => ("MxMessage", "ISO 20022 MX"),
+        FinancialMessage::MtMessage(_) => ("MtMessage", "SWIFT MT"),
+    };
+    format!("{variant} {{ message_type: \"{message_type}\" }}")
+}
+
+fn format_validation_error(error: &IsoFlowError) -> String {
+    match error {
+        IsoFlowError::ValidationFailed(message)
+            if message.contains("missing text block `{4:`")
+                || message.contains("missing basic header block `{1:`") =>
+        {
+            "Invalid SWIFT MT structure: missing mandatory blocks {1} or {4}".to_owned()
+        }
+        other => other.to_string(),
     }
 }
